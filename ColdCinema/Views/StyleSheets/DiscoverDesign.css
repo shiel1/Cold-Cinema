@@ -1,0 +1,257 @@
+﻿.discover-container {
+    background: linear-gradient(45deg, #681f99, #1037c4, #06c4d1);
+}
+
+.title-container {
+    position: relative;
+    text-align: center;
+    background-color: rgba(0,0,0,0.8)
+}
+
+    .title-container h1 {
+        color: rgba(0,0,0,0.1);
+        font-size: 8em;
+        margin: 0;
+        padding: 100px 0;
+        text-align: center;
+        text-transform: uppercase;
+        font-weight: 600;
+        background-size: cover;
+        background-image: url(../Images/SourceLibrary/textBackground.png);
+        -webkit-background-clip: text;
+        animation: background-text-animation 35s linear infinite;
+        filter: saturate(4);
+    }
+
+.section-seperator {
+    width: 100%;
+    height: 20px;
+    background-color: #2d2d2d;
+}
+
+
+@keyframes background-text-animation {
+    0% {
+        background-position: left 0px top 3000px;
+    }
+
+    50% {
+        background-position: right 7500px top 3000px;
+    }
+
+    100% {
+        background-position: right calc(15000px + 100%) top 3000px;
+    }
+}
+
+
+.discover-section {
+    background-color: #1E1E1E;
+    padding: 40px 0 40px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: -webkit-fill-available;
+}
+
+    .discover-section h2 {
+        font-size: 3.4em;
+        font-weight:600;
+        margin: auto 50px; 
+        color: #fff;
+    }
+
+
+.movie-gallery {
+    display: flex;
+    overflow-x: auto;
+    background-color: #171717;
+    padding: 40px;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.genre-recommendation h3 {
+    margin: 0;
+    width: fit-content;
+    background-color: #171717;
+    font-size: 2.4em;
+    border-radius: 18px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    padding: 8px 16px;
+    color: #ddd;
+    margin-left: 40px;
+    min-width: 368px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Movie card */
+.movie-outer-card {
+    padding: 0px;
+    background-color: #00000000;
+    transition: transform 0.3s, all 0.3s;
+    border-radius: 10px;
+}
+
+.active-rim {
+    width: fit-content;
+    height: fit-content;
+    padding: 4px;
+    margin: 0;
+    border-radius: 10px;
+    background-image: conic-gradient(from var(--angle) at 50% 50%, rgb(0, 239, 255), #6e1eff, #ef49ff, rgb(0, 239, 255)); /* Control Bezel's Colors */
+    /*
+        Bezel's Colors Themes:
+        1. conic-gradient(from var(--angle), transparent 70%, blue);
+        2. conic-gradient(from var(--angle), #FFAEBC, #A0E7E5, #B4F8C8, #FBE7C6, #FFAEBC);
+        3. conic-gradient(from var(--angle), #f72585, #7209b7, #3a0ca3, #4361ee, #4cc9f0, #f72585);  
+    */
+    transition: transform 0.3s, all 0.3s;
+    animation: 2.4s rotate linear infinite;
+}
+
+
+    .active-rim:hover {
+        animation: 0.8s rotate linear infinite;
+    }
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+
+@keyframes rotate {
+    from {
+        --angle: 0deg;
+    }
+
+    to {
+        --angle: 360deg;
+    }
+}
+
+
+
+.movie-card {
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, all 0.3s;
+    width: 400px;
+}
+
+    .movie-card img {
+        border-bottom: 4px solid #444;
+        width: auto;
+        max-width: 400px;
+        height: 600px;
+    }
+
+    .movie-card .movie-info {
+        padding: 15px;
+        text-align: center;
+        min-height: 100px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+
+    .movie-card .movie-title {
+        margin-bottom: 5px;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+        width: fit-content;
+        white-space: nowrap;
+        position: relative;
+        display: inline-block; /* Necessary for the animation */
+    }
+
+.scrolling-title {
+    animation: scrollTitle 8s linear infinite; /* Animation for scrolling title */
+    will-change: transform; /* Helps the browser optimize performance */
+}
+
+.movie-year, .movie-stat {
+    font-size: 1.6rem;
+    color: #ccc;
+    height: auto;
+}
+
+/* Hover effect for cards */
+.movie-card:hover, .movie-outer-card:hover  {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+    background-color: #242424;
+}
+
+.movie-outer-card:hover{
+    transform: translateY(-5px);
+}
+
+
+
+    @keyframes scrollTitle {
+        0% {
+            transform: translateX(100%); /* Start from outside on the right */
+        }
+
+        100% {
+            transform: translateX(-100%); /* Reset to start position */
+        }
+    }
+
+/* Links Stlye */
+.links {
+    background-color: #1E1E1E;
+    font-size: 2em;
+    color: #ddd;
+    padding: 40px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.link-suggestion a {
+    color: rgb(0, 239, 255);
+    transition: all 0.2s;
+}
+
+    .link-suggestion a:hover {
+        color: rgb(0, 156, 167);
+    }
+
+    .link-suggestion a:visited {
+        color: #ef49ff;
+        transition: all 0.2s;
+    }
+
+        .link-suggestion a:hover:visited {
+            color: #a128ad;
+        }
+
+
+/* Scrollbar styling */
+.movie-gallery {
+    scrollbar-width: thin;
+    scrollbar-color: #2d2d2d #121212;
+}
+
+    .movie-gallery::-webkit-scrollbar {
+        width: 10px;
+    }
+
+    .movie-gallery::-webkit-scrollbar-thumb {
+        background-color: #2d2d2d;
+        border-radius: 5px;
+    }
+
+    .movie-gallery::-webkit-scrollbar-track {
+        background-color: #121212;
+    }

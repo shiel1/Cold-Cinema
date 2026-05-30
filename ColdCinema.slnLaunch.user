@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Main Launch",
+    "Projects": [
+      {
+        "Path": "ColdCinema\\ColdCinema.csproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "PromotersPortalApp\\PromotersPortalApp.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

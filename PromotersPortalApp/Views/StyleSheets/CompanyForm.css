@@ -1,0 +1,95 @@
+﻿.company-update-container {
+    text-align: center;
+    width: 800px;
+    background: #1E1E1E;
+    border-radius: 10px;
+    box-shadow: 7px 7px 3px 2px rgba(0, 0, 0, 0.4);
+    padding: 60px;
+    margin: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.container-content {
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Company Information */
+.company-info {
+    background-color: #171717;
+    padding: 20px;
+    border-radius: 8px;
+    width: max-content;
+    height: min-content;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.company-movies h2 {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.info-field {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.info-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.info-value {
+    font-size: 1.2rem;
+    color: #bdbdbd;
+}
+
+
+/* Update Form */
+.input-field {
+    padding: 12px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    width: -webkit-fill-available;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.80);
+    background-color: #2d2d2d;
+    color: #bdbdbd;
+    font-size: 18px;
+}
+
+.update-button {
+    display: inline-block;
+    background-color: #00b4be;
+    color: #121212;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px #013c40;
+    font-size: 26px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+    .update-button:hover {
+        background-color: #00f2ff;
+        box-shadow: 0 5px 25px #006167;
+        transform: translateY(-2px);
+    }
+
+.error-msg{
+    font-size: 20px;
+    font-weight: 600;
+    margin: 20px 0 0 0;
+}

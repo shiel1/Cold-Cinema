@@ -1,0 +1,57 @@
+﻿/* Warnings Style */
+#InvalidIDWarningDiv, #GuestWarningDiv, #LackOfDataDiv {
+    display: none;
+}
+
+.warning {
+    display: flex;
+    align-items: center;
+    background-color: #ffe624;
+    color: #000000;
+    border: none;
+    padding: 15px;
+    font-size: 26px;
+    position: relative;
+    margin: 0 0;
+    width: -webkit-fill-available;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Icon and text layout */
+.main-warning-text {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+    /* Warning icon */
+    .main-warning-text i {
+        margin-right: 10px;
+        font-size: 30px;
+    }
+
+/* Warning text style */
+.warning-text {
+    font-weight: bold;
+}
+
+/* Close button styling */
+#closeGuestWarning, #closeInvalidIDWarning, #closeLackOfDataWarning {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 30px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

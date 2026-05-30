@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ColdCinema.Models.Entities.Actor">
+    <Position X="21.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\Actor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Company">
+    <Position X="21.5" Y="9" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="User" Type="ColdCinema.Models.Entities.User" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="21.5" Y="9.874" />
+        <Point X="21.125" Y="9.874" />
+        <Point X="21.125" Y="7.834" />
+        <Point X="18.438" Y="7.834" />
+        <Point X="18.438" Y="7.459" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAhQBAAAAIAEAAAAAAAABAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\Company.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="User" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Genre">
+    <Position X="19.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\Genre.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Hall">
+    <Position X="26.5" Y="10.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="Theater" Type="ColdCinema.Models.Entities.Theater" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="28" Y="11.875" />
+        <Point X="28.26" Y="11.875" />
+        <Point X="28.26" Y="3.758" />
+        <Point X="22.333" Y="3.758" Type="JumpStart" />
+        <Point X="22.167" Y="3.758" Type="JumpEnd" />
+        <Point X="18.875" Y="3.758" />
+        <Point X="18.875" Y="2.781" />
+        <Point X="18.5" Y="2.781" />
+      </Path>
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="9.61" Y="-10.388" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>BAAAAQAABAAAAAAAQgAAAgAAAAAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Models\Entities\Hall.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Theater" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Seats" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Movie">
+    <Position X="26.5" Y="5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <InheritanceLine Type="ColdCinema.Models.Entities.TMDbEntity" ManuallyRouted="true">
+      <Path>
+        <Point X="22.25" Y="3.497" />
+        <Point X="22.25" Y="4.626" />
+        <Point X="27.25" Y="4.626" />
+        <Point X="27.25" Y="5" />
+      </Path>
+    </InheritanceLine>
+    <AssociationLine Name="Genres" Type="ColdCinema.Models.Entities.Genre" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="27.125" Y="5" />
+        <Point X="27.125" Y="4.862" />
+        <Point X="22.333" Y="4.862" Type="JumpStart" />
+        <Point X="22.167" Y="4.862" Type="JumpEnd" />
+        <Point X="20.75" Y="4.862" />
+        <Point X="20.75" Y="5" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AEAAHAAAAIIogAAACgIACAAAAgAAAAAAACQABQQQAAA=</HashCode>
+      <FileName>Models\Entities\Movie.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Company" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Ratings" />
+      <Property Name="Genres" />
+      <Property Name="Actors" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.PaymentMethod">
+    <Position X="14.5" Y="6.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>IAABAQEAAAAAAAAAAAAAAAgAAAkEAAAAAAAAAAEAEAA=</HashCode>
+      <FileName>Models\Entities\PaymentMethod.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="User" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.PreferredDuration">
+    <Position X="18.75" Y="9" Width="1.5" />
+    <AssociationLine Name="User" Type="ColdCinema.Models.Entities.User" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="18.75" Y="10" />
+        <Point X="18.25" Y="10" />
+        <Point X="18.25" Y="7.459" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>BAABAAAAAAAAAAAAAAAAAAgAAEAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\PreferredDuration.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="User" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Rating">
+    <Position X="21.5" Y="7" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAABAAAAABAAEAAAAAAAAAgAAAAEAAEAAAAAAAgAAAA=</HashCode>
+      <FileName>Models\Entities\Rating.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="User" />
+      <Property Name="Movie" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Role">
+    <Position X="14.5" Y="4.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAAAgAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\Role.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Screening">
+    <Position X="24.25" Y="10.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="Tickets" Type="ColdCinema.Models.Entities.Ticket" FixedFromPoint="true">
+      <Path>
+        <Point X="24.25" Y="11.688" />
+        <Point X="16" Y="11.688" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>BAQAABAAIRAAEAAAAgAAAAAAAAAABAEAAAAAAAEAAAA=</HashCode>
+      <FileName>Models\Entities\Screening.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Movie" />
+      <Property Name="Hall" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Tickets" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Seat">
+    <Position X="24.25" Y="12.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="SeatType" Type="ColdCinema.Models.Entities.SeatType">
+      <MemberNameLabel ManuallyPlaced="true" ManuallySized="true">
+        <Position X="-0.859" Y="-1.315" Height="0.182" Width="1.1" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>hAAAAAAAIAAAAAAAAAAAgAAAAAAABgAAAcAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\Seat.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="SeatType" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.SeatType">
+    <Position X="22" Y="12.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAAQAAAAAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\SeatType.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Theater">
+    <Position X="17" Y="1.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="Halls" Type="ColdCinema.Models.Entities.Hall" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="18.5" Y="3.875" />
+        <Point X="22.167" Y="3.875" Type="JumpStart" />
+        <Point X="22.333" Y="3.875" Type="JumpEnd" />
+        <Point X="28.148" Y="3.875" />
+        <Point X="28.148" Y="10.375" />
+        <Point X="27.656" Y="10.375" />
+        <Point X="27.656" Y="10.75" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>QACAAAAAFAAAAAAAABIAgAAAAAAAAAEAAQAAAAAAAEA=</HashCode>
+      <FileName>Models\Entities\Theater.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="TheaterManager" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="Halls" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.Ticket">
+    <Position X="14.5" Y="10.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="User" Type="ColdCinema.Models.Entities.User" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="16" Y="11.088" />
+        <Point X="17.312" Y="11.088" />
+        <Point X="17.312" Y="7.459" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="Seat" Type="ColdCinema.Models.Entities.Seat" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="16" Y="12.438" />
+        <Point X="23.875" Y="12.438" />
+        <Point X="23.875" Y="12.891" />
+        <Point X="24.25" Y="12.891" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="PaymentMethod" Type="ColdCinema.Models.Entities.PaymentMethod">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-1.37" Y="0.182" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAABCAAAAAAAAQABQIAAQAgAAAAEAAAAAIAAIAEQEAA=</HashCode>
+      <FileName>Models\Entities\Ticket.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="User" />
+      <Property Name="Screening" />
+      <Property Name="Seat" />
+      <Property Name="PaymentMethod" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.TMDbEntity">
+    <Position X="21.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entities\TMDbEntity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ColdCinema.Models.Entities.User">
+    <Position X="17" Y="4.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <AssociationLine Name="PreferredDuration" Type="ColdCinema.Models.Entities.PreferredDuration" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="17.824" Y="7.459" />
+        <Point X="17.824" Y="10.25" />
+        <Point X="18.75" Y="10.25" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="PaymentMethods" Type="ColdCinema.Models.Entities.PaymentMethod">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="8.803" Y="0.101" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <AssociationLine Name="Tickets" Type="ColdCinema.Models.Entities.Ticket" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="17.568" Y="7.459" />
+        <Point X="17.568" Y="11.5" />
+        <Point X="16" Y="11.5" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AASAFBKEACIAAAAIE0EAAAgCIwIAAAACCAQAAAAABAA=</HashCode>
+      <FileName>Models\Entities\User.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Role" />
+      <Property Name="PreferredDuration" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Property Name="SelectedGenres" />
+      <Property Name="SelectedActors" />
+      <Property Name="SavedMovies" />
+      <Property Name="PaymentMethods" />
+      <Property Name="Tickets" />
+      <Property Name="Ratings" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="ColdCinema.Models.Classes.SupportSystemXmlModel">
+    <Position X="25" Y="1.75" Width="1.25" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>oAAgACAIAAAAAAAAAAAAAAAAAgAAAAAQAAgAEAAAAAA=</HashCode>
+      <FileName>Models\Classes\SupportSystemXmlModel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

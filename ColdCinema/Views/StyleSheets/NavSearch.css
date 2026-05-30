@@ -1,0 +1,108 @@
+﻿/* From Uiverse.io by ZAKARIAE48CHELLE */
+.navbar-input-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+    height: fit-content;
+    width: fit-content;
+}
+
+.navbar-input {
+    border-style: none !important;
+    height: 50px !important;
+    width: 0px !important;
+    padding: 0px 25px !important;
+    outline: none !important;
+    border-radius: 50% !important;
+    transition: 0.5s ease-in-out !important;
+    background-color: #242424 !important;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3) !important;
+    color: #fff !important;
+    margin: 8px 0 !important;
+}
+
+
+
+    .navbar-input::placeholder,
+    .navbar-input {
+        font-size: 26px !important;
+    }
+
+        .navbar-input::placeholder {
+            color: #8f8f8f;
+        }
+
+.icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right: 0px;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    outline: none;
+    border-style: none;
+    border-radius: 50%;
+    pointer-events: painted;
+    background-color: transparent;
+    transition: 0.2s linear;
+}
+
+    .icon:focus ~ .navbar-input,
+    .navbar-input:focus {
+        box-shadow: none !important;
+        width: 584px !important;
+        height: 47px !important;
+        border-radius: 0px !important;
+        background-color: transparent !important;
+        border-bottom: 3px solid #35f4ff !important;
+        transition: all 500ms cubic-bezier(0, 0.11, 0.35, 2) !important;
+        padding: 0 10px !important;
+    }
+
+
+
+
+
+#searchDropdown {
+    position: fixed;
+    background-color: #2c2c2c;
+    display: none;
+    width: 600px;
+    max-height: 640px;
+    overflow-y: auto;
+    z-index: 10;
+    flex-direction: column;
+    border-radius: 8px;
+    transform: translateX(0%) translateY(55%);
+}
+
+.dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+    transition: all ease 0.2s;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+    .dropdown-item:hover {
+        background-color: #3b3b3b;
+    }
+
+.movie-poster {
+    width: auto;
+    height: auto;
+    max-height: 140px;
+    max-width: 94px;
+    border-radius: 5px;
+}

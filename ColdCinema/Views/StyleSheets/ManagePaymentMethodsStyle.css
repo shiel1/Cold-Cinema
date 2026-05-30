@@ -1,0 +1,85 @@
+﻿.main-container {
+    display: flex;
+    width: fit-content;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #2f2f2f;
+    margin: 60px auto;
+    padding: 30px 60px;
+    border-radius: 20px;
+    color: #fff;
+}
+
+    .main-container h1 {
+        font-weight: 600;
+    }
+
+.addPaymentBtn {
+    width: fit-content;
+    font-size: 1.6em;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-weight: 600;
+    border: none;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #ffffff;
+}
+
+    .addPaymentBtn:hover {
+        background: linear-gradient(135deg, #7cffff, #04b3ff);
+        box-shadow: 2px 3px 7px 1px #004d678c;
+        transform: translateY(-3px);
+        color: #000;
+    }
+
+.z-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ExisitingMethods {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    background: #222222;
+    padding: 20px;
+    width: -webkit-fill-available;
+    border-radius: 6px;
+    gap: 10px;
+    max-height: 800px;
+    overflow-y: auto;
+}
+
+.existing-method {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3333;
+    padding: 10px;
+    border-radius: 6px;
+    color: #d5d5d5;
+}
+
+.delete-button {
+    background: linear-gradient(180deg, #ffa58a, #ff5959);
+    border: none;
+    border-radius: 6px;
+    margin: 0;
+    padding: 10px;
+    box-shadow: 0px 3px 6px 1px #00000041;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+    .delete-button:hover {
+        filter: saturate(3);
+        transform: translateY(-3px);
+        box-shadow: 0px 3px 6px 1px #00000082;
+    }

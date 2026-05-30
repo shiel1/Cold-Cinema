@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://tempuri.org/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="PromoterLogin">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PromoterLoginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="PromoterLoginResult" nillable="true" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCompanyByUserId">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="userID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCompanyByUserIdResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCompanyByUserIdResult" type="tns:Company" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="Company">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RepresentativeID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="MovieCount" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="User" type="tns:User" />
+          <s:element minOccurs="0" maxOccurs="1" name="Movies" type="tns:ArrayOfMovie" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="User">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RoleID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RegistrationDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="City" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="Role" type="tns:Role" />
+          <s:element minOccurs="0" maxOccurs="1" name="PreferredDuration" type="tns:PreferredDuration" />
+          <s:element minOccurs="0" maxOccurs="1" name="SelectedGenres" type="tns:ArrayOfGenre" />
+          <s:element minOccurs="0" maxOccurs="1" name="SelectedActors" type="tns:ArrayOfActor" />
+          <s:element minOccurs="0" maxOccurs="1" name="SavedMovies" type="tns:ArrayOfMovie" />
+          <s:element minOccurs="0" maxOccurs="1" name="PaymentMethods" type="tns:ArrayOfPaymentMethod" />
+          <s:element minOccurs="0" maxOccurs="1" name="Tickets" type="tns:ArrayOfTicket" />
+          <s:element minOccurs="0" maxOccurs="1" name="Ratings" type="tns:ArrayOfRating" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Role">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="RoleID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Description" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PreferredDuration">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="LowerBorder" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpperBorder" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="User" type="tns:User" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfGenre">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Genre" nillable="true" type="tns:Genre" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Genre">
+        <s:complexContent mixed="false">
+          <s:extension base="tns:TMDbEntity" />
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="TMDbEntity">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="TMDbID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EntityName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Movie">
+        <s:complexContent mixed="false">
+          <s:extension base="tns:TMDbEntity">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="Description" type="s:string" />
+              <s:element minOccurs="1" maxOccurs="1" name="Runtime" type="s:int" />
+              <s:element minOccurs="0" maxOccurs="1" name="PosterPath" type="s:string" />
+              <s:element minOccurs="0" maxOccurs="1" name="ReleaseDate" type="s:string" />
+              <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:long" />
+              <s:element minOccurs="1" maxOccurs="1" name="AverageRating" type="s:decimal" />
+              <s:element minOccurs="1" maxOccurs="1" name="RatingCount" type="s:int" />
+              <s:element minOccurs="1" maxOccurs="1" name="InsertionDate" type="s:dateTime" />
+              <s:element minOccurs="0" maxOccurs="1" name="Company" type="tns:Company" />
+              <s:element minOccurs="0" maxOccurs="1" name="Ratings" type="tns:ArrayOfRating" />
+              <s:element minOccurs="0" maxOccurs="1" name="Genres" type="tns:ArrayOfGenre" />
+              <s:element minOccurs="0" maxOccurs="1" name="Actors" type="tns:ArrayOfActor" />
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ArrayOfRating">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Rating" nillable="true" type="tns:Rating" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Rating">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="MovieID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RatingValue" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="User" type="tns:User" />
+          <s:element minOccurs="0" maxOccurs="1" name="Movie" type="tns:Movie" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfActor">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Actor" nillable="true" type="tns:Actor" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Actor">
+        <s:complexContent mixed="false">
+          <s:extension base="tns:TMDbEntity">
+            <s:sequence>
+              <s:element minOccurs="0" maxOccurs="1" name="ActorProfilePath" type="s:string" />
+            </s:sequence>
+          </s:extension>
+        </s:complexContent>
+      </s:complexType>
+      <s:complexType name="ArrayOfMovie">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Movie" nillable="true" type="tns:Movie" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfPaymentMethod">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="PaymentMethod" nillable="true" type="tns:PaymentMethod" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PaymentMethod">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="MethodID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:long" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardType" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ExpiryMonth" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ExpiryYear" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardHolderName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsDefault" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="User" type="tns:User" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfTicket">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Ticket" nillable="true" type="tns:Ticket" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Ticket">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="TicketID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="ScreeningID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="SeatID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="PaymentMethodID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="PurchaseDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="SentBy" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="User" type="tns:User" />
+          <s:element minOccurs="0" maxOccurs="1" name="Screening" type="tns:Screening" />
+          <s:element minOccurs="0" maxOccurs="1" name="Seat" type="tns:Seat" />
+          <s:element minOccurs="0" maxOccurs="1" name="PaymentMethod" type="tns:PaymentMethod" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Screening">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="ScreeningID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="MovieID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="HallID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="ScreeningTime" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="Price" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="Movie" type="tns:Movie" />
+          <s:element minOccurs="0" maxOccurs="1" name="Hall" type="tns:Hall" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Hall" />
+      <s:complexType name="Seat" />
+      <s:element name="GetMoviesByCompanyID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="companyID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMoviesByCompanyIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMoviesByCompanyIDResult" type="tns:ArrayOfMovie" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AddMovie">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="tmdbID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="title" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="runtime" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="releaseDate" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="companyID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="description" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="posterPath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="genres" type="tns:ArrayOfGenre" />
+            <s:element minOccurs="0" maxOccurs="1" name="actors" type="tns:ArrayOfActor" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AddMovieResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="AddMovieResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteMovie">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="movieID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteMovieResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="DeleteMovieResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGenresTable">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetGenresTableResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGenresTableResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCompanyIDs">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetCompanyIDsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCompanyIDsResult" type="tns:ArrayOfLong" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfLong">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="long" type="s:long" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="UpdateCompanyName">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="companyID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="companyName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateCompanyNameResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UpdateCompanyNameResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="PromoterLoginSoapIn">
+    <wsdl:part name="parameters" element="tns:PromoterLogin" />
+  </wsdl:message>
+  <wsdl:message name="PromoterLoginSoapOut">
+    <wsdl:part name="parameters" element="tns:PromoterLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCompanyByUserIdSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCompanyByUserId" />
+  </wsdl:message>
+  <wsdl:message name="GetCompanyByUserIdSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCompanyByUserIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMoviesByCompanyIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMoviesByCompanyID" />
+  </wsdl:message>
+  <wsdl:message name="GetMoviesByCompanyIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMoviesByCompanyIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="AddMovieSoapIn">
+    <wsdl:part name="parameters" element="tns:AddMovie" />
+  </wsdl:message>
+  <wsdl:message name="AddMovieSoapOut">
+    <wsdl:part name="parameters" element="tns:AddMovieResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteMovieSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteMovie" />
+  </wsdl:message>
+  <wsdl:message name="DeleteMovieSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteMovieResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGenresTableSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGenresTable" />
+  </wsdl:message>
+  <wsdl:message name="GetGenresTableSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGenresTableResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCompanyIDsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCompanyIDs" />
+  </wsdl:message>
+  <wsdl:message name="GetCompanyIDsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCompanyIDsResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateCompanyNameSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateCompanyName" />
+  </wsdl:message>
+  <wsdl:message name="UpdateCompanyNameSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateCompanyNameResponse" />
+  </wsdl:message>
+  <wsdl:portType name="PromotersPortalServiceSoap">
+    <wsdl:operation name="PromoterLogin">
+      <wsdl:input message="tns:PromoterLoginSoapIn" />
+      <wsdl:output message="tns:PromoterLoginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyByUserId">
+      <wsdl:input message="tns:GetCompanyByUserIdSoapIn" />
+      <wsdl:output message="tns:GetCompanyByUserIdSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMoviesByCompanyID">
+      <wsdl:input message="tns:GetMoviesByCompanyIDSoapIn" />
+      <wsdl:output message="tns:GetMoviesByCompanyIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AddMovie">
+      <wsdl:input message="tns:AddMovieSoapIn" />
+      <wsdl:output message="tns:AddMovieSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMovie">
+      <wsdl:input message="tns:DeleteMovieSoapIn" />
+      <wsdl:output message="tns:DeleteMovieSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGenresTable">
+      <wsdl:input message="tns:GetGenresTableSoapIn" />
+      <wsdl:output message="tns:GetGenresTableSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyIDs">
+      <wsdl:input message="tns:GetCompanyIDsSoapIn" />
+      <wsdl:output message="tns:GetCompanyIDsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCompanyName">
+      <wsdl:input message="tns:UpdateCompanyNameSoapIn" />
+      <wsdl:output message="tns:UpdateCompanyNameSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="PromotersPortalServiceSoap" type="tns:PromotersPortalServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="PromoterLogin">
+      <soap:operation soapAction="http://tempuri.org/PromoterLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyByUserId">
+      <soap:operation soapAction="http://tempuri.org/GetCompanyByUserId" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMoviesByCompanyID">
+      <soap:operation soapAction="http://tempuri.org/GetMoviesByCompanyID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMovie">
+      <soap:operation soapAction="http://tempuri.org/AddMovie" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMovie">
+      <soap:operation soapAction="http://tempuri.org/DeleteMovie" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGenresTable">
+      <soap:operation soapAction="http://tempuri.org/GetGenresTable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyIDs">
+      <soap:operation soapAction="http://tempuri.org/GetCompanyIDs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCompanyName">
+      <soap:operation soapAction="http://tempuri.org/UpdateCompanyName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="PromotersPortalServiceSoap12" type="tns:PromotersPortalServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="PromoterLogin">
+      <soap12:operation soapAction="http://tempuri.org/PromoterLogin" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyByUserId">
+      <soap12:operation soapAction="http://tempuri.org/GetCompanyByUserId" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMoviesByCompanyID">
+      <soap12:operation soapAction="http://tempuri.org/GetMoviesByCompanyID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMovie">
+      <soap12:operation soapAction="http://tempuri.org/AddMovie" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteMovie">
+      <soap12:operation soapAction="http://tempuri.org/DeleteMovie" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGenresTable">
+      <soap12:operation soapAction="http://tempuri.org/GetGenresTable" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCompanyIDs">
+      <soap12:operation soapAction="http://tempuri.org/GetCompanyIDs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateCompanyName">
+      <soap12:operation soapAction="http://tempuri.org/UpdateCompanyName" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="PromotersPortalService">
+    <wsdl:port name="PromotersPortalServiceSoap" binding="tns:PromotersPortalServiceSoap">
+      <soap:address location="https://localhost:44328/WebServices/PromotersPortalService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="PromotersPortalServiceSoap12" binding="tns:PromotersPortalServiceSoap12">
+      <soap12:address location="https://localhost:44328/WebServices/PromotersPortalService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

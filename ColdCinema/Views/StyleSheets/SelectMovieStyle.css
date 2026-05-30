@@ -1,0 +1,181 @@
+﻿:root {
+    --primary-color: #00c6ff;
+    --primary-dark: #0073a7;
+    --bg-color: #1c1c1c;
+    --card-bg: #2a2a2a;
+    --text-color: #ffffff;
+    --muted-text: #bbbbbb;
+    --border-radius: 10px;
+    --transition-speed: 0.3s;
+    --accent-gradient: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+.CO0 {
+    margin: 60px auto;
+    width: 90%;
+    max-width: 1200px;
+    background: linear-gradient(to bottom right, #1e1e1e, #292929);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    text-align: center;
+    font-size: 3em;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+select, input[type="submit"] {
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 16px;
+    border-radius: var(--border-radius);
+    border: none;
+    margin-bottom: 20px;
+    transition: all var(--transition-speed) ease;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+    select:hover,
+    input[type="submit"]:hover {
+        background-color: #3a3a3a;
+        cursor: pointer;
+    }
+
+.btn-primary {
+    background: var(--accent-gradient);
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all var(--transition-speed);
+}
+
+    .btn-primary:hover {
+        background: linear-gradient(135deg, #7cffff, #04b3ff);
+        box-shadow: 2px 3px 7px 1px #004d678c;
+        transform: translateY(-3px);
+        color: #000;
+    }
+
+.day-tabs {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 10px 10px 30px;
+}
+
+.day-tab {
+    background: #333;
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    color: var(--muted-text);
+    font-weight: bold;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+    white-space: nowrap;
+}
+
+    .day-tab:hover,
+    .day-tab.active {
+        background: var(--primary-color);
+        color: #fff;
+        transform: scale(1.05);
+        box-shadow: 0 4px 10px rgba(0, 198, 255, 0.4);
+    }
+
+.movie-days-wrapper {
+    overflow-x: hidden;
+    overflow-y: auto;
+    max-height: 800px;
+    width: 100%;
+    position: relative;
+    border-radius: var(--border-radius);
+}
+
+.movie-days-container {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 100%;
+}
+
+.day-block {
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.movie-block {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all var(--transition-speed);
+    width: 95%;
+}
+
+    .movie-block:hover {
+        background-color: #333333;
+    }
+
+    .movie-block strong {
+        font-size: 20px;
+        color: #fff;
+    }
+
+.screening-times {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.time-card {
+    background-color: #444;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+    box-shadow: inset 0 0 0 2px transparent;
+}
+
+    .time-card:hover, .time-card.selected-screening {
+        background: var(--primary-color);
+        color: #000;
+        transform: scale(1.05);
+        box-shadow: inset 0 0 0 2px #fff;
+    }
+
+#BtnBuyTickets {
+    margin-top: 40px;
+    width: fit-content;
+    font-size: 1.6em;
+    border-radius: 14px;
+    padding: 15px 25px;
+    margin-left: 10px;
+}
+
+.day-tab.selected-date {
+    background: var(--primary-color);
+    color: #000;
+    font-weight: bold;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 198, 255, 0.4);
+}

@@ -1,0 +1,7 @@
+﻿body {
+    min-height: calc(100vh - 4rem);
+    /*background: linear-gradient(180deg, #008890, #005b90, #1c3163);*/
+    background: url('../images/sourcelibrary/mainBackgroundRepeat.png') top;
+    background-size: 4000px;
+    backdrop-filter: blur(7px) brightness(0.85) saturate(1.2);
+}

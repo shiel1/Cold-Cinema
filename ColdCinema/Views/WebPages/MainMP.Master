@@ -1,0 +1,294 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MainMP.master.cs" Inherits="ColdCinema.Views.WebPages.MainMP" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link rel="icon" type="image/x-icon" href="../Images/SourceLibrary/ColdCinemaLogoWhite.png" />
+
+    <!-- External Style Sheet - Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- External Style Sheet - jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Loading Screen Style & JavaScript -->
+    <link href="../StyleSheets/LoadingScreen.css" rel="stylesheet" />
+    <script src="../Scripts/LoadingScreen.js"></script>
+
+    <!-- Page Style Sheet -->
+    <link href="../StyleSheets/MasterNavs.css" rel="stylesheet" />
+    <link href="../StyleSheets/ElementsRemaster.css" rel="stylesheet" />
+    <link href="../StyleSheets/BodyBackground.css" rel="stylesheet" />
+
+
+    <!-- Properties Changer Style Sheet -->
+    <link href="../StyleSheets/FontManager.css" rel="stylesheet" />
+    <link href="../StyleSheets/ScrollBar.css" rel="stylesheet" />
+    <link href="../StyleSheets/SelectionDisabler.css" rel="stylesheet" />
+    <link href="../StyleSheets/AutoFillDisabler.css" rel="stylesheet" />
+
+
+    <!-- Movie Search Bar Style & JavaScript -->
+    <link href="../StyleSheets/NavSearch.css" rel="stylesheet" />
+    <script src="../Scripts/NavSearch.js"></script>
+    <script>var localMovies = <%=jsArr %>;</script>
+
+
+    <!-- Choices.js Library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server"><!-- Header Content Here --></asp:ContentPlaceHolder>
+
+</head>
+<body>
+    <!-- Loading Screen Elements -->
+    <!--<div class="loader__container">
+        <div class="loader__div">
+            <div class="loader__filmstrip">
+            </div>
+            <p class="loader__text">
+                loading
+            </p>
+        </div>
+    </div>-->
+
+
+    <header>
+        <nav id="mainNavBar" class="top-nav" style="display:flex; align-items: center;">
+            <ul class="nav-menu" style="width:auto; height: fit-content">
+
+                <!-- Cold Cinema Logo Button -->
+                <li><a href="LandingPage.aspx" style="padding: 2px;"><img id="navLogo" class="cold-cinema-logo" src='../Images/SourceLibrary/ColdCinemaFullLogoWhite.png' /></a></li>
+
+
+                <!-- Home Button -->
+                <li><a href="HomePage.aspx"><i class="fa-solid fa-house"></i>  Home</a></li>
+
+
+                <!-- Buy Tickets Button -->
+                <li><a href="SelectMovie.aspx"><i class="fa-solid fa-ticket fa-rotate-90"></i>  Buy Tickets</a></li>
+
+
+                <!-- Discover Button -->
+                <li><button class="discover-button" onclick="window.location.href = 'Discover.aspx';"><i class="fa-solid fa-compass"></i> Discover</button></li>
+
+
+                <!-- Guest User Links -->
+                <asp:PlaceHolder ID="GuestLinks" runat="server">
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i>  Profile <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="Login.aspx"><i class="fa-solid fa-right-to-bracket"></i>  Log In</a></li>
+                            <li><a href="Signup.aspx"><i class="fa-solid fa-pen"></i>  Sign Up</a></li>
+                        </ul>
+                    </li>
+                </asp:PlaceHolder>
+                         
+
+                <!-- Logged-In User Links -->
+                <asp:PlaceHolder ID="UserLinks" runat="server" Visible="false">
+
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="EditAccount.aspx"><i class="fa-solid fa-user-gear"></i>  Manage Account</a></li>
+                            <li><a href="EditPreferences.aspx"><i class="fa-solid fa-sliders"></i>  Preferences</a></li>
+                            <li><a href="Logout.aspx" onclick="return confirm('Are you sure you want to log out?');"><i class="fa-solid fa-door-open"></i>  Log Out</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fa-solid fa-square-plus"></i> Actions</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ManagePaymentMethods.aspx"><i class="fa-solid fa-credit-card"></i>  Payment Metods</a></li>
+                            <li><a href="SelfRequests.aspx"><i class="fa-solid fa-list-check"></i>  Your Requests</a></li>
+                        </ul>
+                    </li>
+                </asp:PlaceHolder>
+
+
+                <!-- Support Team User Links -->
+                <asp:PlaceHolder ID="SupportTeamLinks" runat="server" Visible="false">
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="EditAccount.aspx"><i class="fa-solid fa-user-gear"></i>  Manage Account</a></li>
+                            <li><a href="EditPreferences.aspx"><i class="fa-solid fa-sliders"></i>  Preferences</a></li>
+                            <li><a href="Logout.aspx" onclick="return confirm('Are you sure you want to log out?');"><i class="fa-solid fa-door-open"></i>  Log Out</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fa-solid fa-square-plus"></i> Actions <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ManagePaymentMethods.aspx"><i class="fa-solid fa-credit-card"></i>  Payment Metods</a></li>
+                            <li><a href="SelfRequests.aspx"><i class="fa-solid fa-list-check"></i>  Your Requests</a></li>
+                            <li><a href="ManageRequests.aspx"><i class="fa-solid fa-circle-question"></i>  Manage Requests</a></li>
+                        </ul>
+                    </li>
+                </asp:PlaceHolder>
+
+
+                <!-- Company Promoter User Links -->
+                <asp:PlaceHolder ID="CompanyPromoterLinks" runat="server" Visible="false">
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="EditAccount.aspx"><i class="fa-solid fa-user-gear"></i>  Manage Account</a></li>
+                            <li><a href="EditPreferences.aspx"><i class="fa-solid fa-sliders"></i>  Preferences</a></li>
+                            <li><a href="Logout.aspx" onclick="return confirm('Are you sure you want to log out?');"><i class="fa-solid fa-door-open"></i>  Log Out</a></li>                            
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fa-solid fa-square-plus"></i> Actions <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ManagePaymentMethods.aspx"><i class="fa-solid fa-credit-card"></i>  Payment Metods</a></li>
+                            <li><a href="SelfRequests.aspx"><i class="fa-solid fa-list-check"></i>  Your Requests</a></li>
+                            <li><a href="https://localhost:44332/Views/WebPages/PromotersDashboard.aspx" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i>  Promoters Portal</a></li>
+                        </ul>
+                    </li>
+                </asp:PlaceHolder>
+
+
+                <!-- Theater Manager Links -->
+                <asp:PlaceHolder ID="TheaterManagerLinks" runat="server" Visible="false">
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="EditAccount.aspx"><i class="fa-solid fa-user-gear"></i>  Edit Account</a></li>
+                            <li><a href="EditPreferences.aspx"><i class="fa-solid fa-sliders"></i>  Preferences</a></li>
+                            <li><a href="Logout.aspx" onclick="return confirm('Are you sure you want to log out?');"><i class="fa-solid fa-door-open"></i>  Log Out</a></li>                           
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fa-solid fa-square-plus"></i> Actions <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ManagePaymentMethods.aspx"><i class="fa-solid fa-credit-card"></i>  Payment Metods</a></li>
+                            <li><a href="SelfRequests.aspx"><i class="fa-solid fa-list-check"></i>  Your Requests</a></li>
+                            <li><a href="EditTheater.aspx"><i class="fa-solid fa-clapperboard"></i>  Manage Theater</a></li>
+                            <li><a href="SchedulerManager.aspx"><i class="fa-solid fa-calendar-days"></i>  Manage Schedule</a></li>
+                        </ul>
+                    </li>
+                </asp:PlaceHolder>
+
+
+                <!-- Administrator Links -->
+                <asp:PlaceHolder ID="AdminLinks" runat="server" Visible="false">
+                    <li class="dropdown">
+                        <a href="#"><i class="fas fa-user"></i> Profile <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="EditAccount.aspx"><i class="fa-solid fa-user-gear"></i>  Edit Account</a></li>
+                            <li><a href="EditPreferences.aspx"><i class="fa-solid fa-sliders"></i>  Preferences</a></li>
+                            <li><a href="Logout.aspx" onclick="return confirm('Are you sure you want to log out?');"><i class="fa-solid fa-door-open"></i>  Log Out</a></li>                           
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fa-solid fa-square-plus"></i> Actions <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="ManagePaymentMethods.aspx"><i class="fa-solid fa-credit-card"></i>  Payment Metods</a></li>
+                            <li><a href="SelfRequests.aspx"><i class="fa-solid fa-list-check"></i>  Your Requests</a></li>
+                            <li><a href="ManageRequests.aspx"><i class="fa-solid fa-circle-question"></i>  Manage Requests</a></li>
+                            <li><a href="ManageCompanies.aspx"><i class="fa-regular fa-building"></i>  Manage Companies</a></li>
+                            <li><a href="ManageTheaters.aspx"><i class="fa-solid fa-clapperboard"></i>  Manage Theaters</a></li>
+                            <li><a href="SchedulerManager.aspx"><i class="fa-solid fa-calendar-days"></i>  Manage Schedules</a></li>
+                            <li><a href="ManageUsers.aspx"><i class="fa-solid fa-address-book"></i>  Manage Users</a></li>
+                            <li><a href="https://localhost:44332/Views/WebPages/PromotersDashboard.aspx" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i>  Promoters Portal</a></li>
+                        </ul>
+                    </li>
+                </asp:PlaceHolder>
+
+            </ul>
+
+            
+
+            <!-- Search Bar -->
+            <div class="navbar-input-wrapper" id="inputOuterDiv">
+                <button class="icon" id="manualSearchButton">
+                    <svg
+                      width="25px"
+                      height="25px"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                        <path
+                        d="M11.5 21C16.7467 21 21 16.7467 21 11.5C21 6.25329 16.7467 2 11.5 2C6.25329 2 2 6.25329 2 11.5C2 16.7467 6.25329 21 11.5 21Z"
+                        stroke="#fff"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+                        </path>
+                        <path
+                        d="M22 22L20 20"
+                        stroke="#fff"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+                        </path>
+                    </svg>
+                </button>
+                <input type="text" name="text" class="navbar-input" id="TMDbSearchTextBox" placeholder="search.." autocomplete="off" />
+                <div id="searchDropdown"></div>
+            </div>
+
+
+
+
+            <!-- Right Buttons -->
+            <ul class="nav-menu" style="width:-webkit-fill-available; justify-content: flex-end;">
+
+                <!-- Miscellaneous Dropdown -->
+                <li class="dropdown">
+                    <a href="#"><i class="fa-solid fa-gears"></i>  Misc</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="RequestSupport.aspx"><i class="fa-solid fa-envelope-open-text"></i>Request Support</a></li>
+                        <li><a href="CompaniesDoc.aspx"><i class="fa-solid fa-list"></i>Companies Docs</a></li>
+                        <li><a href="SearchResults.aspx"><i class="fa-solid fa-magnifying-glass"></i>Main Search Page</a></li>
+                    </ul>
+                </li>
+
+                <!-- Logged User Welcome -->
+                <asp:PlaceHolder ID="LoggedInWelcome" runat="server" Visible="false">
+                    <li><a href="#"><asp:Label ID="sessionMessage" runat="server" visible="false"></asp:Label></a></li>
+                </asp:PlaceHolder>
+
+                <!-- Total Online Count -->
+                <li><a href="#"><asp:Label ID="onlineCount" runat="server" Visible="true"></asp:Label></a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <div id="BodyContentBackground"><asp:ContentPlaceHolder ID="BodyContent" runat="server"><!-- Body Content Here --></asp:ContentPlaceHolder></div>
+
+
+
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Us</h2>
+        <p>We are Cold Cinema, bringing the latest blockbuster films to audiences worldwide.</p>
+    </section>
+
+
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>For inquiries, reach us at <a href="mailto:contact@ColdCinema.com">contact@ColdCinema.com</a></p>
+        <p>If you want to send a support request, get in touch with our support team in the <a href="RequestSupport.aspx">support page</a>.</p>
+        <p>Reach the promoters portal to manage movies and see statistics about your company in <a href="https://localhost:44332/Views/WebPages/PromotersDashboard.aspx" target="_blank">Promoters Portal</a>.</p>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Cold Cinema | All Rights Reserved</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+        </div>
+    </footer>
+</body>
+</html>

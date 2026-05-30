@@ -1,0 +1,155 @@
+﻿/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto;
+    color: #e0e0e0;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 60px;
+    height: 100vh;
+    background-color: #1E1E1E;
+    color: white;
+    padding-top: 15px;
+    position: fixed; /*change to absolute*/
+    top: 0;
+    left: 0;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    z-index: 3;
+}
+
+
+.sidebar-header h2 {
+    text-align: center;
+    font-size: 24px;
+    padding-bottom: 20px;
+    transition: background-color 0s ease;
+}
+
+.sidebar-header img {
+    width: 60px;
+    padding: 7px;
+}
+
+.nav-links {
+    padding-left: 0;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+
+.botton-links {
+    height: calc(100% - 150px - 60px - 1px);
+    display: flex;
+    justify-content: flex-end
+}
+
+
+.nav-title {
+    padding: 0px;
+    height: 50px;
+    transition: background-color 0s ease;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    height: 50px;
+}
+
+    .nav-item i {
+        margin-right: 10px;
+    }
+
+    .nav-item:hover {
+        background-color: #282828;
+    }
+
+.nav-text {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Hover effect to expand text */
+.nav-item:hover .nav-text {
+    opacity: 1;
+}
+
+.sidebar:hover {
+    width: 220px;
+    background-color: #222222;
+}
+
+    .sidebar h2 {
+        height: 0px;
+        padding: 0px;
+    }
+
+    .sidebar:hover h2 {
+        height: fit-content;
+        padding-bottom: 25px;
+    }
+
+    .sidebar:hover .nav-text {
+        opacity: 1;
+    }
+
+    .sidebar:hover img{
+        display: none;
+    }
+
+/* Logged-in state: show extra links */
+.logged-in-links {
+    display: none; /* Hidden by default */
+}
+
+    .logged-in-links.active {
+        display: block;
+    }
+
+/* Content Section */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+    flex: 1;
+    background-color: #ffffff;
+}
+
+.welcome-message {
+    text-align: center;
+    margin-top: 50px;
+}
+
+    .welcome-message h1 {
+        font-size: 32px;
+        color: #333;
+    }
+
+    .welcome-message p {
+        font-size: 18px;
+        color: #777;
+    }

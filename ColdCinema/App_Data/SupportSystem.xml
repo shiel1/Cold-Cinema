@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SupportRequests>
+  <Request Id="a4374745-87e1-4611-96ec-6982ff9fa83b" UserId="7439911927494459636" Title="This is the first request" Author="shiel1" OpenDate="2024-11-30T12:03:26.4961435Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:03:26.4961435Z">Hi! this is weird to send a support request to myself, because i am going to reply to this as well.</Message>
+    </Messages>
+  </Request>
+  <Request Id="7b77c905-9a76-4636-bd31-00af153127dd" UserId="2091735454508297376" Title="Can i get special roles?" Author="Sasson" OpenDate="2024-11-30T12:10:27.3306419Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:10:27.3306419Z">i want to support this website an i would like to join the support team!</Message>
+      <Message Author="staff" Timestamp="2024-11-30T13:59:08.2605826Z">never</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:00:26.1267553Z">we dont offer roles for amateurs</Message>
+    </Messages>
+  </Request>
+  <Request Id="363eab7e-9446-4f3f-b0a8-316f2b3455c7" UserId="6170184212541459378" Title="hi can i get bananas?" Author="gili" OpenDate="2024-11-30T12:12:38.7534700Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:12:38.7534700Z">i want to eat bananas</Message>
+      <Message Author="staff" Timestamp="2024-11-30T13:58:22.2317389Z">we are not a banana selling website</Message>
+      <Message Author="staff" Timestamp="2024-11-30T13:58:44.6265356Z">it was an idea of someone else</Message>
+    </Messages>
+  </Request>
+  <Request Id="a4c93bc8-17fa-4a13-9165-85a1b586ff63" UserId="8412091652436099474" Title="would you like to play valorant?" Author="iDoBooom" OpenDate="2024-11-30T12:15:41.1143163Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:15:41.1143163Z">i want to play valorant today, and also watch iron man 3, but maybe in a couple of years...</Message>
+      <Message Author="staff" Timestamp="2024-11-30T13:56:25.6302866Z">i dont have time today for valorant</Message>
+      <Message Author="staff" Timestamp="2024-11-30T13:56:45.4475721Z">however, i would like to watch iron man 3</Message>
+      <Message Author="staff" Timestamp="2024-11-30T13:57:20.3833933Z">when would you like to watch it?</Message>
+    </Messages>
+  </Request>
+  <Request Id="cb98136d-cc03-47b5-b156-0c9995e6b88c" UserId="6481338890881117890" Title="Issue with Login" Author="yaron_123" OpenDate="2024-11-30T12:30:04.5760312Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5770311Z">I am unable to log into my account since yesterday.</Message>
+    </Messages>
+  </Request>
+  <Request Id="c3b6ec24-6c21-4ac8-a219-6223a3a20cbc" UserId="1563259704382300374" Title="Request for Refund" Author="noa_shani" OpenDate="2024-11-30T12:30:04.5780349Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5780349Z">I accidentally bought the wrong ticket. Can I get a refund?</Message>
+    </Messages>
+  </Request>
+  <Request Id="9885d057-756b-4e9c-a057-7832dee31972" UserId="3363788958677674104" Title="Feature Request" Author="sara_klein" OpenDate="2024-11-30T12:30:04.5790335Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5790335Z">Can you add an option to filter movies by language?</Message>
+    </Messages>
+  </Request>
+  <Request Id="0d61de89-9613-45a1-8af6-3ba04213f48b" UserId="5164023685590587484" Title="Payment Failure" Author="idan_mizrahi" OpenDate="2024-11-30T12:30:04.5805455Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5805455Z">The payment for my tickets did not go through, but I was charged.</Message>
+    </Messages>
+  </Request>
+  <Request Id="1dfaa17f-1102-463a-9a27-7ac65e33b0e6" UserId="8472598417290915516" Title="Suggestion for App" Author="maya_gold" OpenDate="2024-11-30T12:30:04.5805455Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5805455Z">It would be great if the app allowed seat selection during booking.</Message>
+    </Messages>
+  </Request>
+  <Request Id="ab856663-4662-4802-833f-9373699bd4b3" UserId="6963963885121040514" Title="Account Deactivation" Author="roni_levi" OpenDate="2024-11-30T12:30:04.5805455Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5805455Z">Please deactivate my account as I no longer use it.</Message>
+    </Messages>
+  </Request>
+  <Request Id="73f02433-629f-4b61-9b34-7714c5cb9226" UserId="1049934051968039658" Title="Cannot Redeem Voucher" Author="shai_23" OpenDate="2024-11-30T12:30:04.5820555Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5820555Z">I am unable to apply my discount voucher for a ticket.</Message>
+    </Messages>
+  </Request>
+  <Request Id="250422d0-8dec-4a3b-9cab-1f9ee41fc484" UserId="4359745974768360378" Title="Request for Collaboration" Author="dvir_cohen" OpenDate="2024-11-30T12:30:04.5830640Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5830640Z">I represent a company interested in advertising on your platform.</Message>
+    </Messages>
+  </Request>
+  <Request Id="f0934589-68f8-402c-9486-7e4d482de21f" UserId="2850547264284154692" Title="Password Reset" Author="miri_shevach" OpenDate="2024-11-30T12:30:04.5830640Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5830640Z">I forgot my password and the reset email is not working.</Message>
+    </Messages>
+  </Request>
+  <Request Id="64d2fe40-68d4-4d2e-9ea5-c72e8a017d8d" UserId="6159817763506889532" Title="Membership Issue" Author="ron_og" OpenDate="2024-11-30T12:30:04.5840645Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5840645Z">My membership benefits are not being applied during booking.</Message>
+    </Messages>
+  </Request>
+  <Request Id="6625a5b2-75b6-437a-8c66-5c072f453e3f" UserId="7959595029157925634" Title="Inquiry about 3D Movies" Author="yoni_shaked" OpenDate="2024-11-30T12:30:04.5860614Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5860614Z">Do you have any screenings available for 3D movies?</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:04:59.6628712Z">no, try "no planet"</Message>
+    </Messages>
+  </Request>
+  <Request Id="c1a12dfb-7f60-42f6-a93b-08920b3f5b1f" UserId="2046100456304438028" Title="Support for Multiple Profiles" Author="or_aharon" OpenDate="2024-11-30T12:30:04.5860614Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5860614Z">Can you add support for multiple profiles under one account?</Message>
+    </Messages>
+  </Request>
+  <Request Id="a557dc37-e885-4ecf-8a7b-fd03e89f88bf" UserId="536584463701027188" Title="Ticket Exchange" Author="maor_kaplan" OpenDate="2024-11-30T12:30:04.5870638Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5870638Z">Can I exchange my ticket for a later show?</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:00:47.5206870Z">no</Message>
+    </Messages>
+  </Request>
+  <Request Id="ec8f6e89-e6e4-4cc1-8bab-9c1d319b47d4" UserId="7155521702944508454" Title="Feedback on Website" Author="tamar_hason" OpenDate="2024-11-30T12:30:04.5890651Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5890651Z">The website is very slow when browsing movie trailers.</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:05:55.5832790Z">this is unrelated to us, its because of TMDb API</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:06:19.1862676Z">try enabling hardware acceleration..</Message>
+    </Messages>
+  </Request>
+  <Request Id="6d673dc9-e0bc-4b52-b2ec-4e56be440138" UserId="5646706481500406592" Title="Request for Subtitles" Author="elad_taub" OpenDate="2024-11-30T12:30:04.5900650Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5900650Z">Can you ensure subtitles for all non-English movies?</Message>
+    </Messages>
+  </Request>
+  <Request Id="26226723-d20e-4a75-a6b8-46430f62fb66" UserId="7446567705172183998" Title="Accessibility Options" Author="shiran_azoulay" OpenDate="2024-11-30T12:30:04.5910636Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5910636Z">Please add more options for visually impaired users.</Message>
+    </Messages>
+  </Request>
+  <Request Id="adacb6ee-b5be-43b0-ad5b-fe93c09a5852" UserId="4842464053834532556" Title="Movie Recommendations" Author="omer_shoval" OpenDate="2024-11-30T12:30:04.5930640Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5930640Z">Can you recommend movies based on my previous purchases?</Message>
+    </Messages>
+  </Request>
+  <Request Id="c7ddaa25-f925-4765-9567-a4191ad3a083" UserId="3333331550271225540" Title="Feedback on App Design" Author="maya_benami" OpenDate="2024-11-30T12:30:04.5940636Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5940636Z">The app layout is confusing. Can you improve the navigation?</Message>
+    </Messages>
+  </Request>
+  <Request Id="d5382530-8155-4653-a31e-b6ea3379c91e" UserId="6642456866714386086" Title="Problem with Booking Seats" Author="yarden_moshe" OpenDate="2024-11-30T12:30:04.5940636Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5940636Z">I cannot select seats for any showtime.</Message>
+    </Messages>
+  </Request>
+  <Request Id="1c5386a6-1193-4ea6-a7d9-5df179411131" UserId="728254199782346412" Title="Inquiry about New Releases" Author="yosef_efrat" OpenDate="2024-11-30T12:30:04.5950652Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5950652Z">When will the new Disney movie be available?</Message>
+    </Messages>
+  </Request>
+  <Request Id="c856842b-0549-4979-a119-172d5049f895" UserId="8442155152211779266" Title="Request for Private Screening" Author="zohar_eldad" OpenDate="2024-11-30T12:30:04.5960649Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5960649Z">Can I book a private screening for a group of friends?</Message>
+    </Messages>
+  </Request>
+  <Request Id="59490af1-41ea-44aa-bca7-595c73b314d1" UserId="1019470244060317074" Title="Website Down" Author="romi_zakai" OpenDate="2024-11-30T12:30:04.5970632Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5970632Z">The website was not accessible for the past few hours.</Message>
+    </Messages>
+  </Request>
+  <Request Id="50392a22-f195-464b-b9ba-cd6df7adab25" UserId="4329291323730917130" Title="Feedback on Support" Author="noam_tal" OpenDate="2024-11-30T12:30:04.5980642Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5980642Z">The response from support is delayed. Please improve.</Message>
+    </Messages>
+  </Request>
+  <Request Id="8d0263a2-446a-4300-b921-e2a9ef2dc0da" UserId="7638117113449682454" Title="Discount Inquiry" Author="yair_venezia" OpenDate="2024-11-30T12:30:04.5990640Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.5990640Z">Do you offer discounts for students?</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:06:37.3388960Z">we are currently working on that</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:06:58.0075160Z">we will reach back when it is integrated</Message>
+    </Messages>
+  </Request>
+  <Request Id="59a347aa-76df-4047-bfe6-fe172c3d78c9" UserId="6129368098926479262" Title="Multiple Charges" Author="sivan_mor" OpenDate="2024-11-30T12:30:04.6000648Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6000648Z">I was charged three times for a single booking. Help!</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:04:21.9788362Z">that did not happen</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:04:32.5529607Z">check with your bank</Message>
+    </Messages>
+  </Request>
+  <Request Id="f1951e1d-ac4e-4910-b368-32cef0a255a1" UserId="3524952594308287338" Title="Feature Request: Movie Ratings" Author="moran_levin" OpenDate="2024-11-30T12:30:04.6010643Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6010643Z">Can you add a feature to rate movies after watching?</Message>
+    </Messages>
+  </Request>
+  <Request Id="5cb9a1ce-748f-4f19-9227-658b6aadfc0a" UserId="1211131570595666814" Title="Event Organization" Author="aviv_mayor" OpenDate="2024-11-30T12:30:04.6040618Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6040618Z">Can I rent a cinema hall for a corporate event?</Message>
+    </Messages>
+  </Request>
+  <Request Id="d52146ee-73f2-46cf-b08f-b06741fcf546" UserId="8924694101076853758" Title="Movie Suggestions" Author="michael_wagner" OpenDate="2024-11-30T12:30:04.6050638Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6050638Z">Can you suggest family-friendly movies available this weekend?</Message>
+    </Messages>
+  </Request>
+  <Request Id="6f71fdd6-c9f3-4676-acf7-1495240fd3c0" UserId="3011718416107539426" Title="Request for Child Discounts" Author="yuda_ashkenazi" OpenDate="2024-11-30T12:30:04.6060648Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6060648Z">Do you offer discounts for children under 12?</Message>
+    </Messages>
+  </Request>
+  <Request Id="3918bf10-8a0c-4b05-9169-cdcba9a63cc0" UserId="6320940450919283634" Title="Feedback on Support Tickets" Author="evgenia_smith" OpenDate="2024-11-30T12:30:04.6070642Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6070642Z">The support ticket system is very efficient. Thank you!</Message>
+      <Message Author="staff" Timestamp="2024-11-30T14:07:19.4391837Z">yes its working pretty well</Message>
+    </Messages>
+  </Request>
+  <Request Id="5a847c28-d051-49b4-b4e6-6b59b64fbb37" UserId="4812010742826886284" Title="Inquiry about Food" Author="ronit_ben_david" OpenDate="2024-11-30T12:30:04.6070642Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6070642Z">Do you allow outside food during movie screenings?</Message>
+    </Messages>
+  </Request>
+  <Request Id="d3052035-3a36-4fd3-bb25-7cbc2792f41b" UserId="1693987762925240778" Title="Inquiry about Group Discounts" Author="noa_tamar" OpenDate="2024-11-30T12:30:04.6140627Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-11-30T12:30:04.6140627Z">Do you offer discounts for groups of 10 or more?</Message>
+    </Messages>
+  </Request>
+  <Request Id="c0df3f6e-a0f6-435b-abb1-17661263dc65" UserId="7439911927494459636" Title="lets make this the longest chat" Author="shiel1" OpenDate="2024-12-02T16:29:24.4301188Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-02T16:29:24.4301188Z">please</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:41.6154763Z">ok here we go</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:43.1102503Z">1</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:44.3248120Z">2</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:45.5058147Z">3</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:51.3186212Z">4</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:52.7627924Z">5</Message>
+      <Message Author="staff" Timestamp="2024-12-02T16:29:54.9554388Z">6</Message>
+      <Message Author="shiel1" Timestamp="2024-12-23T23:46:32.7669090Z">7</Message>
+      <Message Author="shiel1" Timestamp="2024-12-23T23:46:39.9879234Z">8</Message>
+      <Message Author="staff" Timestamp="2024-12-23T23:47:14.4085437Z">9</Message>
+      <Message Author="shiel1" Timestamp="2025-01-04T03:31:56.2136518Z">10</Message>
+      <Message Author="shiel1" Timestamp="2025-01-04T03:36:32.8855898Z">11</Message>
+    </Messages>
+  </Request>
+  <Request Id="b97bb994-7039-446e-a089-e9bf7ebcaf76" UserId="2091735454508297376" Title="lama ha lama loveshet pijama?" Author="Sasson" OpenDate="2024-12-02T18:04:04.8069532Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-02T18:04:04.8069532Z">can you help me?</Message>
+      <Message Author="Sasson" Timestamp="2024-12-02T18:05:03.2237340Z">hello?</Message>
+      <Message Author="staff" Timestamp="2024-12-02T19:41:44.0805243Z">shut your bitch ass up nigga!!!</Message>
+      <Message Author="Sasson" Timestamp="2024-12-02T19:42:31.9031064Z">hey thats rude</Message>
+      <Message Author="Sasson" Timestamp="2024-12-02T19:42:37.6201135Z">i am reporting you</Message>
+      <Message Author="staff" Timestamp="2024-12-02T19:43:38.9795499Z">ok i dont care</Message>
+    </Messages>
+  </Request>
+  <Request Id="6812974e-d968-49a9-815b-16a488bc837a" UserId="53677509152958162" Title="Educational Question" Author="Aviad_Dado" OpenDate="2024-12-03T16:29:43.8640460Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-03T16:29:43.8640460Z">Can i learn about the *History* of movies in this site?</Message>
+    </Messages>
+  </Request>
+  <Request Id="2de149c0-2441-4bc2-969d-897f8f87b819" UserId="7607671541973107178" Title="i like songs" Author="serial" OpenDate="2024-12-03T18:43:36.1209504Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-03T18:43:36.1218887Z">can i hear songs in this site?</Message>
+      <Message Author="staff" Timestamp="2024-12-03T18:45:11.6648330Z">no you stupid, its a site about movies</Message>
+      <Message Author="staff" Timestamp="2024-12-03T18:45:14.2849154Z">stfu</Message>
+      <Message Author="serial" Timestamp="2024-12-03T18:45:46.3967687Z">fuck you!</Message>
+      <Message Author="staff" Timestamp="2024-12-03T18:46:57.2868931Z">do you actually think that you can close this chat without my permission??? nigga</Message>
+    </Messages>
+  </Request>
+  <Request Id="f3c0f262-1742-4f43-b1fa-10377cb161aa" UserId="7607671541973107178" Title="hi there" Author="serial" OpenDate="2024-12-03T18:48:37.5472159Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-03T18:48:37.5472159Z">another request by serial</Message>
+    </Messages>
+  </Request>
+  <Request Id="8069a3b9-e744-4971-b99f-5d43cb0fdec0" UserId="7607671541973107178" Title="open my requests" Author="serial" OpenDate="2024-12-03T21:35:13.9409636Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-03T21:35:13.9409636Z">please open all my requests again</Message>
+    </Messages>
+  </Request>
+  <Request Id="077bb7cd-d440-437f-be53-3cb2a1c09e6e" UserId="7607671541973107178" Title="songs on spotify" Author="serial" OpenDate="2024-12-06T17:21:18.7431262Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-06T17:21:18.7431262Z">hi so, another question on spotify, can i use vectors to determine songs similarity?</Message>
+      <Message Author="staff" Timestamp="2025-05-27T23:49:04.4324764Z">fghfghgfh</Message>
+    </Messages>
+  </Request>
+  <Request Id="190edeb2-de12-4ded-8037-017318a9c9da" UserId="7607671541973107178" Title="Comments on movies" Author="serial" OpenDate="2024-12-06T17:23:14.9464031Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-06T17:23:14.9464031Z">will there be an option to comment on movies?</Message>
+      <Message Author="staff" Timestamp="2025-05-06T23:53:24.7978942Z">no</Message>
+    </Messages>
+  </Request>
+  <Request Id="3c34084c-cec2-4436-8226-6e8f92821e96" UserId="7607671541973107178" Title="Comments on movies" Author="serial" OpenDate="2024-12-06T17:23:26.3523309Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-06T17:23:26.3533307Z">will there be an option to comment on movies?</Message>
+    </Messages>
+  </Request>
+  <Request Id="04c02a0e-a72a-4b91-8770-eb82d1a7d124" UserId="2091735454508297376" Title="HELLO WORLD" Author="Sasson" OpenDate="2024-12-15T19:10:36.1244027Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-15T19:10:36.1244027Z">I am sassonniga</Message>
+      <Message Author="staff" Timestamp="2025-04-11T20:01:05.1874756Z">sasson gay</Message>
+    </Messages>
+  </Request>
+  <Request Id="94d0bb50-f45c-4ff7-88c6-8089d313a64f" UserId="4556240024277223506" Title="New Company Record for my business" Author="IanoCola" OpenDate="2024-12-29T14:22:49.6307721Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2024-12-29T14:22:49.6307721Z">hey, i am asking to open a new company named "Netflix" and assign me the manager to it.</Message>
+    </Messages>
+  </Request>
+  <Request Id="169042a0-c6c0-4600-9f64-888e6d847591" UserId="7361410486611605418" Title="i need access to movies" Author="Adam_Sandler" OpenDate="2025-01-03T23:29:18.2651045Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2025-01-03T23:29:18.2651045Z">hi i am adam sandler</Message>
+      <Message Author="staff" Timestamp="2025-01-03T23:30:47.4059721Z">hey i am shiel</Message>
+      <Message Author="Adam_Sandler" Timestamp="2025-01-03T23:31:09.1521575Z">ok so what?</Message>
+      <Message Author="staff" Timestamp="2025-01-03T23:31:15.0861179Z">hey i am shiel</Message>
+    </Messages>
+  </Request>
+  <Request Id="12ac72c7-e5b7-4362-a9d0-4cad6b3fa4a3" UserId="7361410486611605418" Title="request 2" Author="Adam_Sandler" OpenDate="2025-01-03T23:29:32.1061403Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2025-01-03T23:29:32.1061403Z">hi</Message>
+      <Message Author="staff" Timestamp="2025-01-04T03:31:30.6022507Z">hey i am shiel</Message>
+    </Messages>
+  </Request>
+  <Request Id="129fe194-91ec-4e6b-9893-e655fc9a490f" UserId="5303574483136948680" Title="I have a question about movie ratings" Author="Normal" OpenDate="2025-04-07T19:46:21.6693958Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2025-04-07T19:46:21.6693958Z">How accurate are the percentage shown in the movie page?</Message>
+      <Message Author="staff" Timestamp="2025-04-07T19:52:15.5866803Z">yes it is very accurate, two decimal places.</Message>
+    </Messages>
+  </Request>
+  <Request Id="cf8e6772-b822-4c66-a184-ab9e2c7437bd" UserId="5303574483136948680" Title="Problem with Recommended Movies" Author="Normal" OpenDate="2025-04-07T19:47:32.1556786Z" Status="Closed">
+    <Messages>
+      <Message Author="OP" Timestamp="2025-04-07T19:47:32.1556786Z">When I try to access the recommended movies page it redirects me back. What to do?</Message>
+      <Message Author="staff" Timestamp="2025-04-07T19:50:33.5087460Z">you will need to fill in your recommendation in the preferences page.</Message>
+      <Message Author="Normal" Timestamp="2025-04-07T19:51:02.6207685Z">oh ok thank you!</Message>
+      <Message Author="staff" Timestamp="2025-04-07T19:51:45.6985020Z">is that all sir?</Message>
+      <Message Author="Normal" Timestamp="2025-04-07T19:52:45.3101751Z">yes thank you</Message>
+    </Messages>
+  </Request>
+  <Request Id="16096226-8571-4978-9583-b866960f681d" UserId="5303574483136948680" Title="Can I request you add a movie?" Author="Normal" OpenDate="2025-04-07T19:48:55.8194789Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2025-04-07T19:48:55.8194789Z">Please add the movie "Venom: The Last Dance". I want to be able to rate it.</Message>
+      <Message Author="staff" Timestamp="2025-04-07T19:53:43.8428910Z">we will ask the company promoter responsible for that.</Message>
+    </Messages>
+  </Request>
+  <Request Id="ad46b2e0-13d5-4be7-9040-0b700a94e7f2" UserId="6582419580439947126" Title="Amiti" Author="amiti" OpenDate="2025-05-06T23:44:53.4576637Z" Status="Open">
+    <Messages>
+      <Message Author="OP" Timestamp="2025-05-06T23:44:53.4576637Z">message</Message>
+      <Message Author="amiti" Timestamp="2025-05-06T23:45:05.3959059Z">message2</Message>
+      <Message Author="staff" Timestamp="2025-05-06T23:52:58.6675868Z">message3</Message>
+    </Messages>
+  </Request>
+</SupportRequests>

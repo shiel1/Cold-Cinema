@@ -1,0 +1,123 @@
+﻿.companies-container {
+    max-width: 70%;
+    background-color: #231f20;
+    padding: 40px;
+    margin: 80px auto;
+    border-radius: 10px;
+}
+
+    .companies-container h1 {
+        font-size: 4em;
+        text-align: center;
+        color: #fff;
+    }
+
+.companies-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.company-item {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.company-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.toggle-icon {
+    color: #a0a0a0;
+    transition: all 0.3s;
+    transform: scale(1.5);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+    .toggle-icon:hover {
+        color: #007bff;
+        transform: scale(1.5) rotate(180deg);
+    }
+
+.company-name {
+    font-size: 2em;
+    font-weight: bold;
+    color: #ddd;
+}
+
+.company-movies-list {
+    display: none;
+    overflow-y: auto;
+    transition: all 0.5s ease-in-out;
+    flex-direction: column;
+    max-height: 0px;
+    gap: 20px;
+    background-color: #1f1b1c;
+    padding: 0 20px;
+    margin: 0 36px;
+    border-radius: 10px;
+}
+
+.movie-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 2px solid #292526;
+}
+
+.company-movie-poster {
+    width: 80px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.company-movie-name, .company-movies-count {
+    font-size: 1.8em;
+    width: 80%;
+    color: #d0d0d0;
+    font-weight: 600;
+}
+
+.company-movies-count {
+    font-size: 1em;
+    color: #a0a0a0;
+    font-weight: 100;
+    margin-left: 10px;
+}
+
+    .company-movie-link {
+    position: relative;
+    padding: 8px 14px;
+    font-size: 1.1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+    background-color: #1abde8;
+    border: 1.5px solid #17748d;
+    border-radius: 10px;
+    text-decoration: none;
+    letter-spacing: 1.2px;
+    transition: all 0.2s ease-in-out;
+    overflow: hidden;
+    display: inline-block;
+}
+
+    .company-movie-link:hover {
+        color: #fff;
+        background-color: #00caff;
+        border-color: #00caff;
+        box-shadow: 0px 0px 6px 1px #00caff;
+    }
+
+    .company-movie-link:active {
+        transform: scale(0.95);
+        box-shadow: 3px 5px 15px 1px rgb(0 0 0 / 55%);
+    }

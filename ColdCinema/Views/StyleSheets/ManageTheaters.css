@@ -1,0 +1,310 @@
+﻿
+.main-container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #242424;
+    border-radius: 20px;
+}
+
+.big-title {
+    text-align: center;
+    margin: 20px 0;
+    color: #ddd;
+    font-size: 3.2em;
+}
+
+.theaters {
+    background: #292929;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+    .theaters h2 {
+        margin-top: 0;
+        color: #ccc;
+    }
+
+.theaters-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px 0;
+}
+
+.theater-card {
+    background: #212121;
+    border-radius: 15px;
+    padding: 10px;
+    width: calc(32% - 20px);
+    box-shadow: 0 2px 5px 2px rgb(0 0 0 / 50%);
+    transition: 0.3s all;
+    height: 566px;
+}
+
+    .theater-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 2px 5px 3px rgb(0 0 0 / 50%);
+    }
+
+        .theater-card:hover .upper-card img {
+            transform: scale(1.025);
+        }
+
+.upper-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.theater-img {
+    width: 100%;
+    height: 360px;
+    border-radius: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    transition: 0.3s all;
+    margin-bottom: 10px;
+}
+
+.theater-info {
+    margin: 5px;
+    color: #bbb;
+    font-size: 1.1em;
+    height: 120px;
+}
+
+.upper-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 2px;
+    gap: 5px;
+}
+
+.lower-info {
+    margin: 0 2px;
+}
+
+.vertical-separator {
+    display: inline-block;
+    width: 1px;
+    background: #ccc;
+}
+
+.horizontal-separator {
+    height: 1.5px;
+    background: #ccc;
+    margin: 8px 0;
+}
+
+.lower-card {
+    background-color: #292929;
+    padding: 10px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.theater-buttons {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.manage-btn, .delete-btn {
+    background-color: #00afb9;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 4px;
+    margin: 0 6px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+    .manage-btn:hover, .delete-btn:hover {
+        background-color: #00919a;
+        transform: scale(1.02);
+    }
+
+
+.delete-btn {
+    background-color: #e01e37;
+}
+
+    .delete-btn:hover {
+        background-color: #b41529;
+    }
+
+.empty-new-request-btn {
+    background: #2196f3;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* modal styles */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none;
+    align-items: flex-start;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    z-index: 1000;
+}
+
+    .modal.show {
+        opacity: 1;
+        pointer-events: auto;
+        display: flex;
+    }
+
+/* Modal content styling */
+.modal-content {
+    background: rgb(95 95 95 / 40%);
+    border-radius: 20px;
+    padding: 2rem;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    animation: slideIn 0.5s ease forwards;
+    transform: translateY(-20px);
+    opacity: 0;
+    color: #fff;
+    margin-top: 45vh;
+}
+
+.modal.show .modal-content {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Modal text */
+.modal-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: #f0f0f0;
+}
+
+/* Confirm button - animated gradient */
+.theater-confirm-btn,
+.theater-cancel-btn {
+    padding: 0.75rem 1.8rem;
+    font-size: 1rem;
+    margin: 0 0.5rem;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    color: white;
+}
+
+.theater-confirm-btn {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.theater-cancel-btn {
+    background: linear-gradient(135deg, #6c757d, #343a40);
+}
+
+    /* Gradient animation effect */
+    .theater-confirm-btn::before,
+    .theater-cancel-btn::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 200%;
+        height: 100%;
+        background: inherit;
+        transition: transform 0.5s ease;
+        z-index: -1;
+    }
+
+    .theater-confirm-btn:hover::before,
+    .theater-cancel-btn:hover::before {
+        transform: translateX(50%);
+    }
+
+    .theater-confirm-btn:hover,
+    .theater-cancel-btn:hover {
+        box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        transform: scale(1.05);
+    }
+
+/* Responsive */
+@media (max-width: 500px) {
+    .modal-content {
+        padding: 1.5rem;
+    }
+
+    .theater-confirm-btn,
+    .theater-cancel-btn {
+        display: block;
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+.theater-card h1 {
+    margin: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.new-theater-btn-div {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.empty-new-request-btn {
+    background: #302e2e url(../Images/SourceLibrary/plusIcon.png) center no-repeat;
+    background-size: 50%;
+    border: none;
+    padding: 180px;
+    border-radius: 10px;
+    transition: all 0.15s ease;
+}
+
+    .empty-new-request-btn:hover {
+        transform: scale(1.04);
+        background-color: #353232;
+        cursor: pointer;
+    }

@@ -1,0 +1,109 @@
+﻿/* Search Bar Styling */
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1E1E1E;
+    border-radius: 50px;
+    box-shadow: 0 4px 6px rgb(0, 0, 0, 0.75);
+    padding: 10px 15px;
+    transition: all 0.3s ease-in-out;
+    width: fit-content;
+    margin: 0px auto 25px auto;
+}
+
+/* Input box styling */
+.search-input {
+    padding: 12px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+    width: 250px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.80);
+    background-color: #2d2d2d;
+    color: #bdbdbd;
+}
+
+    .search-input:focus {
+        outline: none;
+        background-color: #383838;
+        color: #fff;
+        box-shadow: 0 4px 8px rgb(0, 0, 0);
+        border: 2px solid #007bff;
+        transition: all 0.3s ease;
+    }
+
+/* Search button styling */
+.search-button {
+    padding: 12px 12px;
+    margin-left: 15px;
+    background-color: #2d2d2d;
+    color: #fff;
+    border: 2px solid #333;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease;
+    box-shadow: 0 2px 6px rgb(0, 0, 0);
+}
+
+    .search-button:hover {
+        background-color: #383838;
+        border-color: #007bff;
+        color: #007bff;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgb(0, 0, 0, 0.80);
+    }
+
+    .search-button:active {
+        transform: translateY(1px);
+        box-shadow: 0 2px 4px rgb(0, 0, 0);
+    }
+
+/* Clear button styling */
+.clear-button {
+    padding: 12px 18px;
+    margin-left: 15px;
+    background-color: #484848;
+    color: #fff;
+    font-weight: 600;
+    border: 2px solid #333;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgb(0, 0, 0);
+}
+
+    /* Clear button hover effect */
+    .clear-button:hover {
+        background-color: #383838;
+        border-color: #007bff;
+        color: #007bff;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgb(0, 0, 0, 0.60);
+    }
+
+    .clear-button:active {
+        transform: translateY(1px);
+        box-shadow: 0 2px 4px rgb(0, 0, 0);
+    }
+
+    /* Styling for the icon */
+    .clear-button i, .search-button i {
+        font-size: 20px;
+    }
+
+/* Hover effects on search input */
+.search-input:focus ~ .search-button {
+    background-color: #00afb9;
+    border: 2px solid #00767d;
+    color: white;
+}

@@ -1,0 +1,259 @@
+﻿/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    color: #E0E0E0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Main Container */
+.container {
+    text-align: center;
+    width: 100%;
+    background: #1E1E1E;
+    border-radius: 10px;
+    box-shadow: 7px 7px 3px 2px rgba(0, 0, 0, 0.4);
+    padding: 60px;
+}
+
+/* Header */
+    .container h1 {
+        font-size: 3.5em;
+        color: #00b4be;
+        margin-bottom: 20px;
+    }
+
+    .container h2 {
+        font-size: 2.5em;
+        color: #B0B0B0;
+        margin-bottom: 40px;
+    }
+
+    .container h3 {
+        font-size: 2em;
+        color: #fff;
+        text-align: left;
+        margin: 20px 0;
+    }
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    background-color: #00b4be;
+    color: #121212;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px #013c40;
+}
+
+    .btn:hover {
+        background-color: #00f2ff;
+        box-shadow: 0 5px 25px #006167;
+        transform: translateY(-2px);
+    }
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    color: #B0B0B0;
+    font-size: 0.9em;
+}
+
+    .footer a {
+        color: #00b4be;
+        text-decoration: none;
+    }
+
+        .footer a:hover {
+            color: #018087;
+        }
+
+/* Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+
+/* Statistics Style */
+.stats{
+    display: flex;
+    flex-direction: column;
+}
+
+.numeric-stats{
+    width: inherit;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.movie-stats {
+    width: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #222222;
+    color: #B0B0B0;
+    transition: all ease 0.2s;
+    padding: 30px;
+    font-size: 2em;
+    border-radius: 10px;
+    width: 450px;
+    justify-content: space-around;
+    font-weight: 600;
+    min-height: 200px;
+}
+
+    .stat-card:hover {
+        transform: scale(1.02);
+        background-color: #272727;
+        color: #fff;
+    }
+
+.stat-value {
+    font-size: 1.4em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+    .stat-value span {
+        font-size: 1.25em;
+    }
+
+
+
+/* Movie Cards Style */
+/* Movie Grid */
+.company-movies {
+    padding: 20px;
+}
+
+.movie-grid-box {
+    background-color: #171717;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.white-space {
+    margin: 0 4px;
+}
+
+.movie-grid {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-items: center;
+    justify-content: center;
+}
+
+/* Movie Card */
+.movie-card {
+    background-color: #2d2d2d;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 250px;
+    height: fit-content;
+    box-shadow: 0px 7px 5px 1px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .movie-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+    }
+
+.upper-card {
+    position: relative;
+}
+
+.movie-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    display: grid;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover .movie-poster {
+    transform: scale(1.05);
+}
+
+.movie-info {
+    padding: 20px;
+    text-align: center;
+    height: max-content;
+}
+
+.upper-info {
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .upper-info span {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+
+.horizontal-separator {
+    margin: 10px 0;
+    border-top: 1.5px solid #444;
+}
+
+.lower-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+    .lower-info span {
+        font-size: 1rem;
+        margin: 0 2px;
+        white-space: nowrap;
+    }
+
+.vertical-separator {
+    height: 20px;
+    width: 1.5px;
+    background-color: #444;
+    position: absolute;
+}

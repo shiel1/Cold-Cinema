@@ -1,0 +1,87 @@
+﻿.login-container {
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #231f20;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+    .login-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.8rem;
+        color: #fff;
+    }
+
+.login-form {
+    align-content: center !important;
+    justify-items: center !important;
+    justify-content: center !important;
+}
+
+.buttonDiv {
+    align-self: center !important;
+    width: 157px;
+}
+
+
+/*.option-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #00b4be;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .option-btn:hover {
+        background-color: #0056b3;
+        box-shadow: 0 4px 10px rgba(0, 91, 187, 0.4);
+    }*/
+
+
+
+.login-button { /*Change The Color to match orange*/ /*Change The Color to match orange*/ /*Change The Color to match orange*/ /*Change The Color to match orange*/
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: #00b4be;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: center;
+}
+
+    .login-button:hover {
+        background-color: #81f8ff;
+        color: #231f20;
+        box-shadow: 0 6px 15px #008890;
+    }
+
+.hidden {
+    display: none;
+}
+
+.error-msg {
+    color: #caa4ff;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

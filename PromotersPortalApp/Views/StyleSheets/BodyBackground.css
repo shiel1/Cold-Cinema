@@ -1,0 +1,7 @@
+﻿body {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.9) 10%, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.9) 90%), url('../Images/movie-collection-background.jpg') center no-repeat;
+    background-position-x: 60px;
+    background-size: cover;
+    backdrop-filter: blur(4px);
+    background-attachment: fixed;
+}

@@ -1,0 +1,114 @@
+﻿.support-container {
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #231f20;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+    .support-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.8rem;
+        color: #fff;
+    }
+
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: #ccc;
+        width: auto;
+    }
+
+    .form-group:not(input) .form-control:not(input) {
+        border: 1px dotted #ccc;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        box-sizing: border-box;
+        transition: border-color 0.3s ease;
+        color: #ccc;
+        width: fit-content;
+    }
+
+    .form-group:not(span):not(label) .form-control:not(span):not(label) {
+        color: #231f20;
+        width: calc(100% - 17px);
+    }
+
+    .form-group .form-control:focus {
+        border-color: #00b4be;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+    }
+
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+}
+
+
+.btn-primary {
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: #00b4be;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: center;
+}
+
+    .btn-primary:hover {
+        background-color: #81f8ff;
+        color: #231f20;
+        box-shadow: 0 6px 15px #008890;
+    }
+
+.buttonOuterDiv {
+    width: inherit;
+    align-content: center !important;
+    justify-items: center !important;
+    justify-content: center !important;
+    display: flex;
+}
+
+
+.buttonDiv {
+    align-self: center !important;
+    width: 188px;
+}
+
+
+
+
+.redirect-btn {
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: #7600be;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: center;
+}
+
+    .redirect-btn:hover {
+        background-color: #da9ffe;
+        color: #231f20;
+        box-shadow: 0 6px 15px #4a0076;
+    }

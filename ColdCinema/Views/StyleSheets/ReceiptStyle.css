@@ -1,0 +1,129 @@
+﻿/* From Uiverse.io by R1SH4BH81 */
+/* Body */
+.receipt-container {
+    margin:0;
+    margin-bottom: 30px;
+    width: 450px;
+}
+
+.receipt {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 0px;
+}
+
+hr {
+    height: 1px;
+    background-color: #2e2e2e; /* Dark gray line */
+    border: none;
+}
+
+.receipt-card {
+    width: 100%;
+    background: #1c1c1c; /* Dark background for a professional look */
+    box-shadow: 0px 187px 75px rgba(0, 0, 0, 0.01), 0px 105px 63px rgba(0, 0, 0, 0.05), 0px 47px 47px rgba(0, 0, 0, 0.09), 0px 12px 26px rgba(0, 0, 0, 0.1), 0px 0px 0px rgba(0, 0, 0, 0.1);
+}
+
+.receipt-title {
+    height: 40px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    border-bottom: 1px solid #ffffff;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+/* Cart */
+.cart {
+    border-radius: 25px 25px 0px 0px;
+}
+
+    .cart .steps {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+        .cart .steps .step {
+            display: grid;
+            gap: 10px;
+        }
+
+            .cart .steps .step span {
+                font-size: 18px;
+                
+                color: #ffffff; /* White text */
+                margin-bottom: 8px;
+                display: block;
+            }
+
+            .cart .steps .step p {
+                font-size: 11px;
+                
+                color: #bbbbbb; /* Light gray text */
+            }
+p span {
+    font-size: 13px !important;
+    color: #d2d2d2 !important;
+}
+
+
+
+/* Checkout */
+.payments .receipt-details {
+    display: grid;
+    grid-template-columns: 10fr 2fr;
+    padding: 0px;
+    gap: 5px;
+}
+
+    .payments .receipt-details span:nth-child(odd) {
+        font-size: 13px;
+        color: #d2d2d2; /* White text */
+    }
+
+    .payments .receipt-details span:nth-child(even) {
+        font-size: 13px;
+
+        color: #bbbbbb; /* Light gray text */
+        text-align: end;
+    }
+
+.checkout .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10px 10px 20px;
+    background-color: #191919;
+    border-radius: 0 0 25px 25px;
+}
+
+.price {
+    font-size: 22px;
+    color: #ffffff; /* White text */
+    font-weight: 900;
+}
+
+.checkout .checkout-btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    /* height: 36px; */
+    background: #555555;
+    border-radius: 7px;
+    border: 1px solid #2e2e2e;
+    color: #ffffff;
+    font-size: 13px;
+    transition: all 0.3s cubic-bezier(0.15, 0.83, 0.66, 1);
+    padding: 7px 14px;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+    .checkout .checkout-btn:hover {
+        background-color: #777777; /* Slightly lighter gray on hover */
+    }

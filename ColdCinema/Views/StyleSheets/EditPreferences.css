@@ -1,0 +1,55 @@
+﻿.preference-container {
+    max-width: 60%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #231f20;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease;
+}
+
+    .preference-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.6rem;
+        color: #d0d0d0;
+    }
+
+.slider-container, .genre-container, .actor-container {
+    background-color: #2b2728;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px 0px;
+}
+
+
+.slider-container input[type=submit] {
+    width: fit-content;
+}
+
+
+h3 {
+    margin-bottom: 15px;
+}
+
+/* Deselect Button Style */
+.deselect-all-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    margin-top: 20px;
+    background-color: #f05d23;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+    .deselect-all-btn:hover {
+        background-color: #e63946;
+        transform: scale(1.02);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    }

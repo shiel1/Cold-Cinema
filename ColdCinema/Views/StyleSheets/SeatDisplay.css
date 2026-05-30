@@ -1,0 +1,44 @@
+﻿.grid-container {
+    margin-bottom: 20px;
+}
+
+.seat-row {
+    display: flex;
+}
+
+.seat {
+    width: 50px;
+    height: 50px;
+    margin: 4px;
+    border-radius: 5px;
+    background-color: #ddd;
+    cursor: pointer;
+}
+
+    .seat.selected {
+        background-color: #4CAF50;
+        background: url('../images/sourcelibrary/regular-seat.png') no-repeat center;
+        background-size: contain;
+    }
+
+    .seat.premium-selected {
+        background-color: #FFD700;
+        background: url('../images/sourcelibrary/premium-seat.png') no-repeat center;
+        background-size: contain;
+    }
+
+    .seat.special-selected {
+        background-color: #FF6347;
+        background: url('../images/sourcelibrary/special-seat.png') no-repeat center;
+        background-size: contain;
+    }
+
+    .seat.empty {
+        background-color: #ddd;
+        background: url('../images/sourcelibrary/empty-seat.png') no-repeat center;
+        background-size: contain;
+    }
+
+.controls button {
+    margin: 5px;
+}

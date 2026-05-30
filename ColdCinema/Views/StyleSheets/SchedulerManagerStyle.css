@@ -1,0 +1,305 @@
+﻿/* basic styling for the timetable grid */
+.timetable-grid {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+    .timetable-grid th, .timetable-grid td {
+        border: 1px solid #ccc;
+        padding: 5px;
+        text-align: center;
+        position: relative;
+        min-width: 80px;
+        height: 40px;
+    }
+
+    .timetable-grid th {
+        background: #f0f0f0;
+    }
+/* styling for movie bank */
+.movie-bank {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+    background: #fafafa;
+}
+
+.movie-item, .movie-card {
+    padding: 5px;
+    background: #ddd;
+    cursor: grab;
+    display: inline-block;
+}
+
+
+
+/* General Page Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 90%;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: #242424; /* Darker background */
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}
+
+/* Header */
+h1 {
+    font-size: 48px;
+    color: #f1f1f1;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Step Containers */
+.form-group {
+    background-color: #2c2c2c; /* Slightly lighter dark background */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+    width: 800px;
+}
+
+/* Labels */
+label {
+    color: #f1f1f1;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Select Box and Buttons */
+select, input[type="submit"] {
+    width: -webkit-fill-available;
+    padding: 12px;
+    margin: 12px 0;
+    border: 2px solid #444;
+    border-radius: 8px;
+    background-color: #333;
+    color: #f1f1f1;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+    /* Focus States */
+    select:focus, input[type="submit"]:focus {
+        border-color: #5e47ff;
+        outline: none;
+    }
+
+/* Timetable Grid */
+#BodyContent_TimetablePanel table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#BodyContent_TimetablePanel th, #BodyContent_TimetablePanel td {
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    color: #f1f1f1;
+    border: 1px solid #444;
+}
+
+#BodyContent_TimetablePanel th {
+    background-color: #2c2c2c;
+    font-weight: 600;
+}
+
+/* Movie Bank */
+#BodyContent_MovieBankPanel {
+    background-color: #2c2c2c;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+    width: 45%;
+}
+
+h2 {
+    color: #f1f1f1;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.movie-bank {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: #222222;
+    border-radius: 15px;
+    height: 600px;
+    overflow: auto;
+    justify-content: center;
+}
+
+.movie-item, .movie-card {
+    padding: 5px;
+    background-color: #3b3b3b;
+    color: #f1f1f1;
+    font-size: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    width: 220px;
+}
+
+    .movie-item:hover, .movie-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    }
+
+.movie-poster-img {
+    height: 100px;
+    border-radius: 8px;
+}
+
+.movie-info {
+    text-align: center;
+    width: 100%;
+}
+
+.movie-drag-poster {
+    height: 100px;
+}
+
+/* Submit Buttons */
+#BodyContent_SaveConfigurationBtn, .save-btn {
+    padding: 14px 28px;
+    background-color: #00b894;
+    color: #f1f1f1;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: fit-content;
+    margin: auto;
+    font-size: 26px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+    #BodyContent_SaveConfigurationBtn:hover, .save-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0px 0px 10px 0px #005a48;
+    }
+
+/* Hall Selection */
+#BodyContent_HallRadioList {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+    #BodyContent_HallRadioList input[type="radio"] {
+        width: 20px;
+        height: 20px;
+        margin-right: 8px;
+    }
+
+    #BodyContent_HallRadioList label {
+        color: #f1f1f1;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+#BodyContent_TimetablePanel {
+    width: 80%;
+}
+
+/* Input Fields */
+input[type="text"], input[type="number"], select {
+    width: -webkit-fill-available;
+    padding: 12px;
+    margin: 12px 0;
+    border: 2px solid #444;
+    border-radius: 8px;
+    background-color: #333;
+    color: #f1f1f1;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+    input[type="text"]:focus, input[type="number"]:focus, select:focus {
+        border-color: #5e47ff;
+        outline: none;
+    }
+
+/* Timetable Cell */
+#BodyContent_TimetablePanel td[data-occupied="false"]:hover {
+    background-color: #2c2c2c;
+    transition: background-color 0.3s ease;
+}
+
+/* Movie Item in Bank */
+.movie-card, .movie-item {
+    background-color: #3b3b3b;
+    padding: 5px;
+    border-radius: 8px;
+    color: #f1f1f1;
+    font-size: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    gap: 5px;
+}
+
+    .movie-card:hover, .movie-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    }
+
+    /* General Button Hover Effects */
+    input[type="submit"]:hover, .movie-card:hover, .movie-item:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    }
+
+/* Animation */
+.fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+
+.schedule-item {
+    width: 90%;
+    max-width: 250px;
+    margin: auto;
+}
+
+    .schedule-item:hover {
+        cursor: crosshair;
+    }
+
+.table-bank-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    width: 100%;
+}

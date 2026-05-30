@@ -1,0 +1,237 @@
+﻿/* ===== Container ===== */
+.container {
+    max-width: 1200px;
+    margin: 100px auto;
+    background-color: #1a1a1a;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* ===== Title ===== */
+.page-title {
+    font-size: 3rem;
+    text-align: center;
+    color: #8f75ff;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ===== Form Groups ===== */
+.form-group:before {
+    background-color: transparent;
+}
+
+.form-group:hover:before {
+    background-color: transparent;
+}
+
+.theater-img {
+    width: 50%;
+    margin-left: 30px;
+    border-radius: 10px
+}
+
+input[type="text"],
+select,
+input[type="file"] {
+    width: -webkit-fill-available;
+    padding: 14px;
+    border: 2px solid #333;
+    background-color: #252525;
+    color: #fafafa;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+    input[type="text"]:focus,
+    select:focus,
+    input[type="file"]:focus {
+        border-color: #7b6fff;
+        outline: none;
+        box-shadow: 0 0 8px rgba(123, 111, 255, 0.6);
+    }
+
+/* ===== File Upload Note ===== */
+span[id*="Validator"] {
+    font-size: 0.9rem;
+    color: #ffb6b6;
+    display: block;
+    margin-top: 0.4rem;
+}
+
+/* ===== Buttons ===== */
+/* 🔥 Primary Confirm Button — stays vibrant */
+.btn-primary-confirm {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    font-weight: bold;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 75, 43, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+    .btn-primary-confirm:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 25px rgba(255, 75, 43, 0.5);
+    }
+
+
+/* 🎯 addExclusiveHallBtn — more calm and neutral */
+#addExclusiveHallBtn {
+    background: #252525; /* subtle dark grey */
+    color: #ddd;
+    font-weight: 500;
+    padding: 12px 24px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+    margin-right: 10px;
+}
+
+    #addExclusiveHallBtn:hover {
+        background: #333;
+        color: #fff;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+
+/* ===== Hall Layout Section ===== */
+.hall-layout {
+    background-color: #2a2a2a;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgb(185, 128, 240, 0.08);
+    transition: transform 0.3s ease-in-out;
+}
+
+.hall-title {
+    color: #ffd86b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+    .hall-title button, .delete-hall-btn {
+        background-color: transparent;
+        border: 1px solid #ff6b6b;
+        color: #ff6b6b;
+        padding: 6px 14px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+        .hall-title button:hover, .delete-hall-btn:hover {
+            background-color: #ff6b6b;
+            color: #fff;
+        }
+
+.hall-delete {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.delete-hall-btn {
+    padding: 12px 20px;
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* ===== Controls Group ===== */
+.controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.controlGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+    .controlGroup button {
+        background-color: #444;
+        color: #ddd;
+        border: none;
+        padding: 10px 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+        .controlGroup button:hover {
+            background-color: #7b6fff;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+.seat-grid-readonly .seat-grid-class .seat-row .seat.empty {
+    border: 1px dashed #888;
+}
+
+.seat-grid-readonly .seat-grid-class .seat-row .seat {
+    cursor: default;
+}
+
+.seat-grid-class {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+/* ===== Error Message ===== */
+.error-msg {
+    color: #ff4b2b;
+    font-size: 0.95rem;
+    margin-top: 0.8rem;
+}
+
+/* ===== Hall Display Section ===== */
+.hall-display {
+    background-color: #1f1f1f;
+    border: 1px dashed #555;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.hall-layout-readonly {
+    background-color: #2b2b2b;
+    border-radius: 12px;
+    padding: 1.2rem;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+    .hall-layout-readonly h3 {
+        color: #ffd86b;
+        margin-bottom: 1rem;
+    }
+
+/* ===== Animations ===== */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,19 @@
+﻿to do:
++ add a lot of records
+
+
+<SupportRequests>
+	<Request Id="0" UserId="0" Title="Example1" Author="shiel1" OpenDate="yyyy-MM-ddThh:mm:ssZ" Status="Open">
+		<Messages>
+			<Message Author="OP" Timestamp="yyyy-MM-ddThh:mm:ssZ">Message1</Message>
+			<Message Author="staff" Timestamp="yyyy-MM-ddThh:mm:ssZ">Message2</Message>
+			<Message Author="shiel1" Timestamp="yyyy-MM-ddThh:mm:ssZ">Message3</Message>
+		</Messages>
+	</Request>
+	<Request Id="1" UserId="1" Title="Example2" Author="Sasson" OpenDate="yyyy-MM-ddThh:mm:ssZ" Status="Closed">
+		<Messages>
+			<Message Author="OP" Timestamp="yyyy-MM-ddThh:mm:ssZ">Hello1</Message>
+			<Message Author="Sasson" Timestamp="yyyy-MM-ddThh:mm:ssZ">Hello2</Message>
+		</Messages>
+	</Request>
+</SupportRequests>

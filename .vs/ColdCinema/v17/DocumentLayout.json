@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|c:\\users\\user\\desktop\\visual studio projects\\c# html projects\\coldcinema\\coldcinema\\views\\webpages\\purchasetickets.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\webpages\\purchasetickets.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|c:\\users\\user\\desktop\\visual studio projects\\c# html projects\\coldcinema\\coldcinema\\views\\scripts\\loadingscreen.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\loadingscreen.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\jszip.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\jszip.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\inpagesearch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\inpagesearch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\inpageactorsearch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\inpageactorsearch.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\homepage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\homepage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\hallmanagement.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\hallmanagement.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\genretitleclick.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\genretitleclick.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\genresscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\genresscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\downloadqr.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\downloadqr.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\doubleslider.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\doubleslider.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\discoverrimactivation.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\discoverrimactivation.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\companiesdoc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\companiesdoc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\colorthief.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\colorthief.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\closewarnings.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\closewarnings.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\autoscrollbehavior.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\autoscrollbehavior.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\actorsscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\actorsscript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\actorsearchresults.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\actorsearchresults.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\coldcinema\\views\\scripts\\actorloader.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{996383CF-3D85-4845-8E18-991CF6973DEB}|ColdCinema\\ColdCinema.csproj|solutionrelative:coldcinema\\views\\scripts\\actorloader.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 204,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 25,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2073376347:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:276896205:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2127699762:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1460576920:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144638692:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PurchaseTickets.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\WebPages\\PurchaseTickets.aspx.cs",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\WebPages\\PurchaseTickets.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\WebPages\\PurchaseTickets.aspx.cs",
+              "RelativeToolTip": "ColdCinema\\Views\\WebPages\\PurchaseTickets.aspx.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAAwAIBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T23:50:57.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:657653085:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:592904010:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:206992569:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1043709797:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoadingScreen.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\LoadingScreen.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\LoadingScreen.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\LoadingScreen.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\LoadingScreen.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:46:15.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "jszip.min.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\jszip.min.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\jszip.min.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\jszip.min.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\jszip.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:46:14.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InPageSearch.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\InPageSearch.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\InPageSearch.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\InPageSearch.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\InPageSearch.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:46:13.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InPageActorSearch.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\InPageActorSearch.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\InPageActorSearch.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\InPageActorSearch.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\InPageActorSearch.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:46:12.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomePage.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\HomePage.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\HomePage.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\HomePage.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\HomePage.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:46:10.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HallManagement.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\HallManagement.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\HallManagement.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\HallManagement.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\HallManagement.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:46:09.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenreTitleClick.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\GenreTitleClick.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\GenreTitleClick.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\GenreTitleClick.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\GenreTitleClick.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:26.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenresScript.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\GenresScript.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\GenresScript.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\GenresScript.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\GenresScript.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:22.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DownloadQr.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\DownloadQr.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\DownloadQr.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\DownloadQr.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\DownloadQr.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:21.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DoubleSlider.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\DoubleSlider.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\DoubleSlider.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\DoubleSlider.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\DoubleSlider.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:20.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DiscoverRimActivation.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\DiscoverRimActivation.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\DiscoverRimActivation.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\DiscoverRimActivation.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\DiscoverRimActivation.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:19.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CompaniesDoc.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\CompaniesDoc.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\CompaniesDoc.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\CompaniesDoc.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\CompaniesDoc.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:17.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ColorThief.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ColorThief.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\ColorThief.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ColorThief.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\ColorThief.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:16.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CloseWarnings.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\CloseWarnings.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\CloseWarnings.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\CloseWarnings.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\CloseWarnings.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:15.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AutoScrollBehavior.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\AutoScrollBehavior.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\AutoScrollBehavior.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\AutoScrollBehavior.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\AutoScrollBehavior.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:14.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ActorsScript.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ActorsScript.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\ActorsScript.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ActorsScript.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\ActorsScript.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:12.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ActorSearchResults.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ActorSearchResults.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\ActorSearchResults.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ActorSearchResults.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\ActorSearchResults.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:11.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ActorLoader.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ActorLoader.js",
+              "RelativeDocumentMoniker": "ColdCinema\\Views\\Scripts\\ActorLoader.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Visual Studio Projects\\C# HTML Projects\\ColdCinema\\ColdCinema\\Views\\Scripts\\ActorLoader.js",
+              "RelativeToolTip": "ColdCinema\\Views\\Scripts\\ActorLoader.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-10T19:43:09.727Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

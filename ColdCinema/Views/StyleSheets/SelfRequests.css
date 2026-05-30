@@ -1,0 +1,211 @@
+﻿h2 {
+    color: #fff;
+    margin-left: 12px;
+}
+
+/* Container for Requests */
+.requests {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Open and Closed Request Sections */
+.openRequests, .closedRequests {
+    background-color: #292425;
+    border-radius: 10px;
+    /*box-shadow: 0 5px 15px rgba(0, 255, 255, 0.2);*/
+    padding: 20px;
+    border: none;
+}
+
+/* Individual Request Item */
+.openRequest, .closedRequest {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: #312e2e;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+    .openRequest:hover, .closedRequest:hover {
+        transform: scale(1.002);
+        background-color: #353232;
+    }
+
+    .openRequest .request-title, .closedRequest .request-title {
+        justify-content: left;
+    }
+
+
+.confirm-closure-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-color: #312e2e;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+
+.request-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: white;
+    flex: auto;
+}
+
+.request-date {
+    font-size: 1rem;
+    color: #888;
+    text-align: center;
+    min-width: 160px;
+    text-align: center;
+}
+
+/* Vertical Separator */
+.vertical-separator {
+    height: 30px;
+    border-left: 2px solid #ddd;
+    margin: 0 15px;
+}
+
+/* Button Styling */
+.open-chat-btn, .close-request-btn, .new-request-btn, .close-confirm-btn, .close-cancel-btn {
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+    .open-chat-btn:active, .close-request-btn:active, .new-request-btn:active, .close-confirm-btn:active, .close-cancel-btn:active {
+        transform: scale(0.98);
+    }
+
+/* Open Chat Button (specific style) */
+.open-chat-btn {
+    background-color: #4A90E2;
+}
+
+    .open-chat-btn:hover {
+        background-color: #357ABD;
+    }
+
+/* Close Request Button (specific style) */
+.close-request-btn {
+    background-color: #e74c3c;
+    margin-left: 10px;
+}
+
+    .close-request-btn:hover {
+        background-color: #c0392b;
+    }
+
+
+.new-request-btn {
+    margin:  0px 5px;
+    padding: 10px 15px;
+    background-color: #2dc77f;
+    height: 100%;
+    width: fit-content;
+    align-self: end;
+    flex: 2;
+}
+
+    .new-request-btn:hover {
+        background-color: #1BA67E;
+    }
+
+.close-confirm-btn {
+    background-color: #e74c3c;
+    margin-right: 10px;
+}
+
+    .close-confirm-btn:hover {
+        background-color: #c0392b;
+    }
+
+
+.close-cancel-btn {
+    background-color: #e7bf3c;
+}
+
+    .close-cancel-btn:hover {
+        background-color: #caa220;
+    }
+
+
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .requests {
+        padding: 10px;
+    }
+
+    .openRequests, .closedRequests {
+        padding: 15px;
+    }
+
+    .openRequest, .closedRequest {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .request-title {
+        margin-bottom: 10px;
+    }
+
+    .request-date {
+        margin-bottom: 10px;
+    }
+
+    .vertical-separator {
+        display: none;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+.no-results-div {
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    gap: 200px;
+}
+
+    .no-results-div img {
+        background: #00000000;
+        width: 500px;
+        height: auto;
+        border: none;
+        margin-left: 55px;
+    }
+
+.empty-new-request-btn {
+    background: #302e2e url("../Images/SourceLibrary/plusIcon.png") center no-repeat;
+    background-size: 50%;
+    border: none;
+    padding: 120px 127.5px;
+    border-radius: 10px;
+    transition: all 0.15s ease;
+
+}
+
+    .empty-new-request-btn:hover {
+        transform: scale(1.04);
+        background-color: #353232;
+        cursor: pointer;
+    }

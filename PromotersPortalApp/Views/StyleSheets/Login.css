@@ -1,0 +1,93 @@
+﻿.login-container {
+    text-align: center;
+    width: 100%;
+    background: #1E1E1E;
+    border-radius: 10px;
+    box-shadow: 7px 7px 3px 2px rgba(0, 0, 0, 0.4);
+    padding: 60px;
+}
+
+    .login-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.8rem;
+        color: #fff;
+    }
+
+.login-form {
+    align-content: center !important;
+    justify-items: center !important;
+    justify-content: center !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.buttonDiv {
+    align-self: center !important;
+    width: 157px;
+}
+
+.login-button { /*Change The Color to match orange*/ /*Change The Color to match orange*/ /*Change The Color to match orange*/ /*Change The Color to match orange*/
+    padding: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: #00b4be;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: center;
+}
+
+    .login-button:hover {
+        background-color: #81f8ff;
+        color: #231f20;
+        box-shadow: 0 6px 15px #008890;
+    }
+
+.hidden {
+    display: none;
+}
+
+.error-msg {
+    color: #caa4ff;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Input fields */
+input[type="text"], input[type="password"], input[type="email"] {
+    font-family: 'Barlow-Medium';
+    width: -webkit-fill-available;
+    /*width: calc(100% - 17px);*/
+    width: 459px;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background-color: #f9f9f9;
+    box-shadow: inset 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+    input[type="text"]:focus, input[type="password"]:focus, input[type="email"]:focus {
+        border-color: #00b4be;
+        background-color: #fff;
+        outline: none;
+        box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+    }

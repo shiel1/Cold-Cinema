@@ -1,0 +1,395 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+    z-index: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.hero-upper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: inherit;
+}
+
+.hero-right-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 80px;
+    width: min-content;
+}
+
+.hero-left-content {
+    background-color: #0000004a;
+    padding: 40px;
+    border-radius: 45px;
+}
+
+.hero-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 14rem;
+    color: #ffffff;
+    width: min-content;
+    height: min-content;
+    white-space: nowrap;
+    text-shadow: 0px 0px 12px #ffffff;
+    margin: 0;
+    animation: titleFadeIn 2s;
+}
+
+.hero-subtitle {
+    font-size: 4.2vh;
+    color: white;
+    text-align: center;
+    margin: 0;
+    width: -webkit-fill-available;
+    animation: subtitleFadeIn 2s;
+}
+
+.hero-icon {
+    width: 480px;
+}
+
+
+/* Animations */
+@keyframes titleFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes subtitleFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* From Uiverse.io by StealthWorm */
+.hero-btn-link {
+    text-decoration: none;
+}
+
+.hero-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 16rem;
+    overflow: hidden;
+    height: 8rem;
+    background-size: 300% 300%;
+    cursor: pointer;
+    backdrop-filter: blur(1rem);
+    border-radius: 2.2rem;
+    transition: 0.5s;
+    animation: gradient_301 5s ease infinite;
+    border: double 4px transparent;
+    background-image: linear-gradient(#212121, #212121), linear-gradient( 137.48deg, #00fff0 10%, #fe53bb 45%, #8f51ea 67%, #0044ff 87% );
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+}
+
+#container-stars {
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    transition: 0.5s;
+    backdrop-filter: blur(1rem);
+    border-radius: 2.2rem;
+}
+
+strong {
+    z-index: 2;
+    font-size: 3em;
+    letter-spacing: 5px;
+    color: #ffffff;
+    text-shadow: 0 0 4px white;
+}
+
+#glow {
+    position: absolute;
+    display: flex;
+    width: 12rem;
+}
+
+.hero-circle {
+    width: 100%;
+    height: 30px;
+    filter: blur(2rem);
+    animation: pulse_3011 4s infinite;
+    z-index: -1;
+}
+
+    .hero-circle:nth-of-type(1) {
+        background: rgba(254, 83, 186, 0.636);
+    }
+
+    .hero-circle:nth-of-type(2) {
+        background: rgba(142, 81, 234, 0.704);
+    }
+
+.hero-btn:hover #container-stars {
+    z-index: 1;
+    background-color: #212121;
+}
+
+.hero-btn:hover {
+    transform: scale(1.02);
+}
+
+.hero-btn:active {
+    border: double 4px #00fff0;
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+    animation: none;
+}
+
+    .hero-btn:active .hero-circle {
+        background: #00fff0;
+    }
+
+#stars {
+    position: relative;
+    background: transparent;
+    width: 200rem;
+    height: 200rem;
+}
+
+    #stars::after {
+        content: "";
+        position: absolute;
+        top: -10rem;
+        left: -100rem;
+        width: 100%;
+        height: 100%;
+        animation: animStar2 270s linear infinite;
+    }
+
+    #stars::after {
+        background-image: radial-gradient(#ffffff 1px, transparent 1%);
+        background-size: 50px 50px;
+    }
+
+    #stars::before {
+        content: "";
+        position: absolute;
+        top: -10%;
+        left: -50%;
+        width: 112%;
+        height: 112%;
+        animation: animStar1 180s linear infinite;
+    }
+
+    #stars::before {
+        background-image: radial-gradient(#ffffff 1px, transparent 1%);
+        background-size: 50px 50px;
+        opacity: 0.5;
+    }
+
+@keyframes animStar1 {
+    from {
+        transform: translateY(0) translateX(-80em);
+        transform: rotate(-180deg);
+    }
+
+    to {
+        transform: translateY(-135rem) translateX(0em);
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes animStar2 {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0);
+    }
+}
+
+@keyframes gradient_301 {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes pulse_3011 {
+    0% {
+        transform: scale(0.75);
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.7);
+    }
+
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+    }
+
+    100% {
+        transform: scale(0.75);
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+}
+
+
+
+
+
+/* Hero Background */
+
+@keyframes move {
+    100% {
+        transform: translate3d(0, 0, 1px) rotate(360deg);
+    }
+}
+
+
+@keyframes gradient-animation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.hero-background {
+    position: fixed;
+    width: -webkit-fill-available;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: linear-gradient(230deg,#00262e 20%,#150034 50%,#310021);
+    animation: gradient-animation 20s ease infinite;
+    background-size: 180% 180%;
+    overflow: hidden;
+}
+
+    .hero-background span {
+        width: 50vmin;
+        height: 50vmin;
+        border-radius: 50vmin;
+        backface-visibility: hidden;
+        position: absolute;
+        animation: move;
+        animation-duration: 25;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+    }
+
+
+        .hero-background span:nth-child(0) {
+            color: #c73eea;
+            top: 21%;
+            left: 72%;
+            animation-duration: 241s;
+            animation-delay: -13s;
+            transform-origin: 8vw -22vh;
+            box-shadow: 100vmin 0 13.400205166554768vmin currentColor;
+        }
+
+        .hero-background span:nth-child(1) {
+            color: #40ede2;
+            top: 61%;
+            left: 42%;
+            animation-duration: 75s;
+            animation-delay: -94s;
+            transform-origin: -14vw 22vh;
+            box-shadow: 100vmin 0 13.277355562904495vmin currentColor;
+        }
+
+        .hero-background span:nth-child(2) {
+            color: #f04c8e;
+            top: 79%;
+            left: 51%;
+            animation-duration: 24s;
+            animation-delay: -109s;
+            transform-origin: -5vw 25vh;
+            box-shadow: -100vmin 0 12.73397822779235vmin currentColor;
+        }
+
+        .hero-background span:nth-child(3) {
+            color: #c73eea;
+            top: 8%;
+            left: 96%;
+            animation-duration: 146s;
+            animation-delay: -138s;
+            transform-origin: 12vw 17vh;
+            box-shadow: -100vmin 0 12.628969942940097vmin currentColor;
+        }
+
+        .hero-background span:nth-child(4) {
+            color: #40ede2;
+            top: 21%;
+            left: 64%;
+            animation-duration: 176s;
+            animation-delay: -40s;
+            transform-origin: 23vw 22vh;
+            box-shadow: 100vmin 0 13.405018326186271vmin currentColor;
+        }
+
+        .hero-background span:nth-child(5) {
+            color: #ee7a44;
+            top: 48%;
+            left: 44%;
+            animation-duration: 57s;
+            animation-delay: -228s;
+            transform-origin: -18vw -24vh;
+            box-shadow: -100vmin 0 13.035300455223837vmin currentColor;
+        }
+
+        .hero-background span:nth-child(6) {
+            color: #c73eea;
+            top: 13%;
+            left: 95%;
+            animation-duration: 61s;
+            animation-delay: -26s;
+            transform-origin: -6vw 10vh;
+            box-shadow: -100vmin 0 13.139423525833013vmin currentColor;
+        }
+
+        .hero-background span:nth-child(7) {
+            color: #40ede2;
+            top: 15%;
+            left: 63%;
+            animation-duration: 65s;
+            animation-delay: -226s;
+            transform-origin: 14vw -23vh;
+            box-shadow: 100vmin 0 13.288080336969463vmin currentColor;
+        }

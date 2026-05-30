@@ -1,0 +1,53 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="PortalMP.master.cs" Inherits="PromotersPortalApp.Views.WebPages.PortalMP" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <link rel="icon" type="image/x-icon" href="../Images/ColdCinemaLogoWhite.png">
+
+    <!-- External Style Sheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Page Style Sheet -->
+    <link href="../StyleSheets/MasterPage.css" rel="stylesheet" />
+    <link href="../StyleSheets/BodyBackground.css" rel="stylesheet" />
+    <link href="../StyleSheets/SelectionDisabler.css" rel="stylesheet" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server"><!-- Header Content Here --></asp:ContentPlaceHolder>
+</head>
+<body>
+<form id="MasterForm" runat="server">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <img runat="server" id="navLogo" class="cold-cinema-logo" src='../Images/ColdCinemaFullLogoWhite.png' />
+            <h2 class="nav-text nav-title">Promoter Portal</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="PromotersDashboard.aspx" class="nav-item"><i class="fa-solid fa-chart-bar"></i><span class="nav-text">Dashboard</span></a></li>              
+            <!-- Conditional Links based on logged-in status -->
+            <asp:PlaceHolder ID="GuestLink" runat="server">
+                <li><a href="PromotersLogin.aspx" class="nav-item"><i class="fa fa-sign-in-alt"></i><span class="nav-text">Login</span></a></li>
+            </asp:PlaceHolder>
+            <asp:PlaceHolder ID="LoggedInLink1" runat="server">
+                <li><a href="ManageMovies.aspx" class="nav-item"><i class="fa fa-film"></i><span class="nav-text">Manage Movies</span></a></li>
+                <li><a href="CompanyManagment.aspx" class="nav-item"><i class="fa fa-list"></i><span class="nav-text">Company Managment</span></a></li>
+            </asp:PlaceHolder>
+        </ul>
+        <ul class="nav-links botton-links">
+            <asp:PlaceHolder ID="LoggedInLink2" runat="server">
+                <li><a class="nav-item" onclick="if(confirm('Are you sure you want to log out?')) document.getElementById('LogoutBTN').click();"><i class="fa-solid fa-door-open"></i><span class="nav-text">Logout</span></a></li>
+                <asp:Button UseSubmitBehavior="false" runat="server" ID="LogoutBTN" OnClick="LogoutBTN_Click" ClientIDMode="Static" style="display: none;" />
+            </asp:PlaceHolder>
+            <li><a href="https://localhost:44328/Views/WebPages/HomePage.aspx" target="_blank" class="nav-item"><i class="fa-solid fa-arrow-up-right-from-square"></i><span class="nav-text">Cold Cinema</span></a></li>
+        </ul>
+    </div>
+
+
+
+    <div><asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"><!-- Body Content Here --></asp:ContentPlaceHolder></div>
+</form>
+</body>
+</html>

@@ -1,0 +1,41 @@
+﻿/* Custom scrollbar styles */
+::-webkit-scrollbar {
+    width: 11px; /* Scrollbar width */
+    height: 11px; /* Horizontal scrollbar height */
+}
+
+*:not(body)::-webkit-scrollbar {
+    width: 9.5px;
+    height: 9.5px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1b191a; /* Track background */
+    border-radius: 0px;
+}
+
+*:not(body)::-webkit-scrollbar-track {
+    border-radius: 9px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(145deg, #292929, #232323);
+    border-radius: 9px;
+    border: 3px solid #1c191b; /* Creates a "padding" effect around the thumb */
+    box-shadow: none;
+    transition: all 0.3s ease-in-out;
+}
+
+*:not(body)::-webkit-scrollbar-thumb {
+    border: 2.5px solid #1c191b; /* Creates a "padding" effect around the thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(145deg, #2b2b2b, #252525);
+    box-shadow: 0 3px 6px rgb(0 0 0 / 45%);
+}
+
+::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(145deg, #272727, #212121);
+    box-shadow: 0 3px 6px rgb(0 0 0 / 35%);
+}
